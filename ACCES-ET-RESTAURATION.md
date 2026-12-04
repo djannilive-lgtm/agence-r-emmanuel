@@ -48,7 +48,7 @@ Ou plus simple : donne le fichier `.bundle` (ou le zip) à Claude dans une nouve
 
 ## 5. Mettre sur Vercel
 
-Sur vercel.com : « Add New… → Project », importer le dépôt GitHub. Aucun réglage à changer : `vercel.json` indique déjà de servir le dossier `dist` sans étape de build.
+Sur vercel.com : « Add New… → Project », importer le dépôt GitHub. Aucun réglage à changer : le site est à la racine du dépôt (Framework : « Other », pas de commande de build, pas de dossier de sortie).
 
 ## 6. Modifier le site
 
