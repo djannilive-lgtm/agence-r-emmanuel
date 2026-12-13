@@ -29,6 +29,7 @@ const IC = {
   villa: '<path d="M3.5 11.5 12 5l8.5 6.5"/><path d="M6 10v9h12v-9"/><path d="M10 19v-5h4v5"/>',
   appartement: '<path d="M6 20V4.5h12V20"/><path d="M4 20h16"/><path d="M9.5 8h1M13.5 8h1M9.5 11.5h1M13.5 11.5h1M9.5 15h1M13.5 15h1"/>',
   terrain: '<path d="M4 17.5 8 7l8 2 4 8.5z"/><path d="M8 7v-3M16 9V6"/>',
+  cle: '<circle cx="8" cy="15.5" r="3.8"/><path d="m10.8 12.7 8.2-8.2"/><path d="m15.8 7.7 2.2 2.2M13.6 9.9l1.6 1.6"/>',
   duplex: '<path d="M3.5 12 9 7.5l3 2.4"/><path d="M5 11v8h14v-8"/><path d="M11 10.5 15.5 7l5 4"/><path d="M12 19v-4h3v4"/>',
 };
 const icon = (k, cls = 'ic') => `<span class="${cls}" aria-hidden="true"><svg viewBox="0 0 24 24">${IC[k]}</svg></span>`;
@@ -152,6 +153,7 @@ const head = ({ title, desc, moment }) => `<!doctype html>
 }
 </style>
 <link rel="stylesheet" href="assets/site.css">
+<script>try{if(sessionStorage.getItem('rem-ecran'))document.documentElement.classList.add('ecran-vu')}catch(e){}</script>
 <script>document.documentElement.classList.add('js-anim');setTimeout(()=>{if(!window.__anim)document.documentElement.classList.remove('js-anim')},2500)</script>
 </head>
 <body>
@@ -263,6 +265,29 @@ page('index.html', {
   title: `${NAME} : agence immobilière à Cocody Angré, Abidjan`,
   desc: `Achat, vente, location, gestion, plans 2D et 3D, travaux et nettoyage : l’Agence R-Emmanuel SARL suit votre logement à Abidjan et en Côte d’Ivoire.`,
 }, '', `
+<div class="ecran" id="ecran" role="dialog" aria-modal="true" aria-labelledby="ecran-h">
+  <img class="ecran__fond" src="assets/img/accueil-mobile.jpg" alt="" aria-hidden="true">
+  <div class="ecran__haut">
+    <img class="ecran__logo" src="assets/logo-sombre.png" width="888" height="360" alt="Agence R-Emmanuel SARL">
+    <p class="ecran__titre" id="ecran-h">Agence immobilière à Cocody Angré, Abidjan</p>
+  </div>
+  <div class="ecran__bas">
+    <ul class="ecran__trio">
+      <li><a href="biens.html#r-v-0-0-0" data-ecran-ok>${icon('villa', 'ecran__ic')}<strong>Acheter</strong><small>Maisons et terrains</small></a></li>
+      <li><a href="biens.html#r-l-0-0-0" data-ecran-ok>${icon('cle', 'ecran__ic')}<strong>Louer</strong><small>Meublés et logements</small></a></li>
+      <li><a href="amenagement-decoration.html" data-ecran-ok>${icon('travaux', 'ecran__ic')}<strong>Aménager</strong><small>Construction et déco</small></a></li>
+    </ul>
+    <button class="ecran__entrer" type="button" id="ecran-entrer">Entrer sur le site${arrow}</button>
+  </div>
+</div>
+<script>
+(() => {
+  const e = document.getElementById('ecran'), html = document.documentElement;
+  const vu = () => { try { sessionStorage.setItem('rem-ecran', '1'); } catch (x) {} };
+  document.getElementById('ecran-entrer').addEventListener('click', () => { vu(); e.classList.add('ecran--sort'); setTimeout(() => { html.classList.add('ecran-vu'); scrollTo(0, 0); }, 450); });
+  e.querySelectorAll('[data-ecran-ok]').forEach(a => a.addEventListener('click', vu));
+})();
+</script>
 <main id="top">
   <section class="hx" aria-labelledby="hero-h">
     <div class="hx__fond">
