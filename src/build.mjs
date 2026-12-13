@@ -1,9 +1,12 @@
 // Générateur du site Agence R-Emmanuel : écrit toutes les pages HTML dans le dossier parent.
-import { writeFileSync } from 'node:fs';
+import { writeFileSync, readFileSync } from 'node:fs';
+import { createHash } from 'node:crypto';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const OUT = join(dirname(fileURLToPath(import.meta.url)), '..');
+// numéro de version des fichiers CSS/JS : change dès que le fichier change, pour éviter les vieilles copies en cache
+const ver = f => createHash('sha1').update(readFileSync(join(OUT, f))).digest('hex').slice(0, 8);
 const N = ' ';
 const NAME = 'Agence R-Emmanuel';
 const MAIN = 'Demander un devis';
@@ -152,7 +155,7 @@ const head = ({ title, desc, moment }) => `<!doctype html>
   --ly-scale: 1.12;
 }
 </style>
-<link rel="stylesheet" href="assets/site.css">
+<link rel="stylesheet" href="assets/site.css?v=${ver('assets/site.css')}">
 <script>try{if(sessionStorage.getItem('rem-ecran'))document.documentElement.classList.add('ecran-vu')}catch(e){}</script>
 <script>document.documentElement.classList.add('js-anim');setTimeout(()=>{if(!window.__anim)document.documentElement.classList.remove('js-anim')},2500)</script>
 </head>
@@ -237,7 +240,7 @@ const footer = ({ h2 = 'Parlons de votre projet', line = `La visite coûte 50${N
 
 <script type="module" src="assets/system.js"></script>
 <script type="module" src="assets/motion/motion.js"></script>
-<script type="module" src="assets/anim.js"></script>
+<script type="module" src="assets/anim.js?v=${ver('assets/anim.js')}"></script>
 </body>
 </html>
 `;
