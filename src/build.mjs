@@ -197,7 +197,7 @@ const nav = cur => `
 </header>
 `;
 
-const footer = ({ h2 = 'Parlons de votre projet', line = `La visite coûte 70${N}000${N}FCFA à Cocody et 100${N}000${N}FCFA à Abidjan. Elle est comptée comme une avance sur les travaux si le chantier est confié à l’agence.` } = {}) => `
+const footer = ({ h2 = 'Parlons de votre projet', line = `La visite coûte 70${N}000${N}FCFA à Cocody et 100${N}000${N}FCFA à Abidjan. Elle est comptée comme une avance sur les travaux si le chantier est confié à l’agence.` } = {}, cur = '') => `
 <footer class="pied" id="contact" aria-labelledby="close-h">
   <div class="wrap pied__grid">
     <div class="pied__cta">
@@ -227,9 +227,14 @@ const footer = ({ h2 = 'Parlons de votre projet', line = `La visite coûte 70${N
   </div>
 </footer>
 
-<nav class="actionbar" aria-label="Contact rapide">
-  <a class="btn btn--primary" href="${WA}">WhatsApp</a>
-  <a class="btn btn--secondary" href="${TEL_HREF}">Appeler</a>
+<nav class="tabbar" aria-label="Navigation rapide">
+  ${[
+    ['index.html', 'Accueil', '<path d="M3.5 11.5 12 5l8.5 6.5"/><path d="M6 10v9h12v-9"/><path d="M10 19v-5h4v5"/>', ['accueil']],
+    ['biens.html', 'Biens', IC.cle, ['biens']],
+    [WA, 'WhatsApp', '<path d="M12 3.5a8.5 8.5 0 0 0-7.4 12.7L3.5 20.5l4.4-1.1A8.5 8.5 0 1 0 12 3.5z"/><path d="M9 8.6c.3-.6.8-.6 1-.1l.6 1.4c.1.3 0 .6-.2.8l-.5.5c.5 1.1 1.4 2 2.5 2.5l.5-.5c.2-.2.5-.3.8-.2l1.4.6c.5.2.5.7-.1 1-.9.6-2.3.6-4-.6-1.4-1-2.3-2.3-2.5-3.4-.1-.8.1-1.5.5-2z"/>', [], true],
+    ['index.html#services', 'Services', IC.travaux, ['services', 'cuisines', 'chantiers', 'realisations']],
+    ['contact.html', 'Contact', '<path d="M6 4h3l1.5 4-2 1.5a11 11 0 0 0 6 6l1.5-2 4 1.5v3a2 2 0 0 1-2 2A16 16 0 0 1 4 6a2 2 0 0 1 2-2z"/>', ['contact', 'devis']],
+  ].map(([href, label, svg, curs, centre]) => `<a class="tabbar__item${centre ? ' tabbar__item--centre' : ''}" href="${href}"${curs.includes(cur) ? ' aria-current="page"' : ''}><span class="tabbar__ic"><svg viewBox="0 0 24 24" aria-hidden="true">${svg}</svg></span><span class="tabbar__txt">${label}</span></a>`).join('\n  ')}
 </nav>
 
 <script type="module" src="assets/system.js"></script>
@@ -239,7 +244,7 @@ const footer = ({ h2 = 'Parlons de votre projet', line = `La visite coûte 70${N
 </html>
 `;
 
-const page = (file, opts, cur, body, foot = {}) => writeFileSync(join(OUT, file), head(opts) + nav(cur) + body + footer(foot));
+const page = (file, opts, cur, body, foot = {}) => writeFileSync(join(OUT, file), head(opts) + nav(cur) + body + footer(foot, cur));
 
 const heroStatement = ({ h1, lead, btns, facts, img, alt = '', eyebrow = 'Agence R-Emmanuel' }) => `
   <section class="ph${img ? ' ph--img' : ''}" aria-labelledby="hero-h">
@@ -624,7 +629,7 @@ for (const b of BIENS) {
 page('visite-devis.html', {
   title: `Visite et devis : ${NAME}, Abidjan`,
   desc: `Demandez une visite et un devis à l’Agence R-Emmanuel : 70 000 FCFA à Cocody, 100 000 FCFA à Abidjan, 150 000 FCFA dans le Grand Abidjan. Grille tarifaire complète.`,
-}, '', `
+}, 'devis', `
 <main id="top">
   <section class="bande page-top" id="demande" aria-labelledby="hero-h">
     <div class="wrap">

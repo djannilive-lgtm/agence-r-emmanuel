@@ -789,3 +789,27 @@ a.galerie__item { cursor: pointer; }
 }
 /* mobile : les 7 métiers en lignes compactes */
 @media (max-width: 639px) { .hx .gages { display: flex !important; flex-wrap: wrap; gap: 8px 16px; } .hx .gages li { margin: 0; } }
+
+/* ---------------------------------------------- barre d'onglets façon appli (téléphone) */
+.tabbar { display: none; }
+@media (max-width: 767px) {
+  body { padding-bottom: calc(70px + env(safe-area-inset-bottom)); }
+  .tabbar {
+    position: fixed; left: 0; right: 0; bottom: 0; z-index: 900; display: grid; grid-template-columns: repeat(5, minmax(0, 1fr));
+    align-items: end; height: calc(66px + env(safe-area-inset-bottom)); padding: 0 6px env(safe-area-inset-bottom);
+    background: rgb(253 248 238 / .94); -webkit-backdrop-filter: blur(14px); backdrop-filter: blur(14px);
+    border-top: 1px solid rgb(10 32 70 / .08); box-shadow: 0 -8px 24px rgb(10 32 70 / .08);
+  }
+  .tabbar__item { display: grid; justify-items: center; gap: 3px; padding: 9px 2px 10px; color: #5b6478; text-decoration: none; font: 600 11px/1.1 var(--font-text); -webkit-tap-highlight-color: transparent; }
+  .tabbar__ic { display: grid; place-items: center; width: 26px; height: 26px; }
+  .tabbar__ic svg { width: 24px; height: 24px; fill: none; stroke: currentColor; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; }
+  .tabbar__item[aria-current="page"] { color: #0a2046; }
+  .tabbar__item[aria-current="page"] .tabbar__ic { color: #c9962e; }
+  .tabbar__item[aria-current="page"] .tabbar__txt::after { content: ""; display: block; width: 16px; height: 3px; margin: 3px auto 0; border-radius: 3px; background: #c9962e; }
+  .tabbar__item--centre { color: #0a2046; padding-top: 0; }
+  .tabbar__item--centre .tabbar__ic { width: 56px; height: 56px; margin-top: -22px; border-radius: 50%;
+    background: linear-gradient(180deg, #e2b354, #c9962e); color: #0a2046; box-shadow: 0 8px 20px rgb(201 150 46 / .45), 0 0 0 4px #fdf8ee; }
+  .tabbar__item--centre .tabbar__ic svg { width: 27px; height: 27px; stroke-width: 1.8; }
+  .tabbar__item:active .tabbar__ic { transform: scale(.94); }
+  body.nav-locked .tabbar { display: none; }
+}
