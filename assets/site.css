@@ -787,3 +787,5 @@ a.galerie__item { cursor: pointer; }
   body.nav-locked { overflow: hidden; }
   .nav.is-open .nav__links { grid-column: auto; justify-content: flex-start; }
 }
+/* mobile : les 7 métiers en lignes compactes */
+@media (max-width: 639px) { .hx .gages { display: flex !important; flex-wrap: wrap; gap: 8px 16px; } .hx .gages li { margin: 0; } }
