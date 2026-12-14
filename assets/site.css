@@ -721,3 +721,10 @@ a.galerie__item { cursor: pointer; }
 @keyframes ecran-monte { from { opacity: 0; transform: translateY(18px); } to { opacity: 1; transform: none; } }
 @keyframes ecran-zoom { from { transform: scale(1.06); } to { transform: scale(1); } }
 @media (prefers-reduced-motion: reduce) { .ecran__fond, .ecran__haut, .ecran__bas { animation: none; } .ecran { transition: none; } }
+
+/* résidences meublées : 4 tuiles */
+.cats--4 { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+@media (max-width: 899px) { .cats--4 { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+/* 4 pôles + le bloc devis : le devis prend la place restante */
+@media (min-width: 640px) { .services > .service--devis:nth-child(5) { grid-column: span 2; } }
+#meubles-residences { padding-bottom: 24px !important; }

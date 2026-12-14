@@ -38,41 +38,34 @@ const IC = {
 const icon = (k, cls = 'ic') => `<span class="${cls}" aria-hidden="true"><svg viewBox="0 0 24 24">${IC[k]}</svg></span>`;
 
 const POLES = [
-  { slug: 'immobilier', nav: 'Immobilier', title: 'Immobilier', img: 'remise-cles.jpg', alt: 'Remise d’une clé de maison, suivie d’une poignée de main', ic: 'transactions',
-    h1: 'Achat, vente, location et gestion de biens',
-    lead: `L’agence vend et loue des duplex, des terrains, des villas et des appartements en Côte d’Ivoire, et gère les biens des propriétaires${N}: locataires, loyers et suivi des paiements.`,
-    cta: ['Voir les biens', 'biens.html'],
-    facts: [['Biens', 'Duplex, terrains, villas, appartements'], ['Meublés', 'Abidjan, Dakar, Praia, Sal'], ['Gestion', 'Loyers encaissés par l’agence']],
-    h2: 'Les services immobiliers', sub: 'Chaque bien du catalogue porte une référence. Donnez-la au téléphone ou sur WhatsApp, l’agence retrouve le bien tout de suite.',
-    rows: [['Achat de biens', 'Terrains, villas, duplex et appartements en Côte d’Ivoire.'], ['Vente de biens', 'Votre bien présenté dans le catalogue de l’agence.'], ['Location de logements', 'Logements vides ou meublés, à Abidjan et à l’intérieur du pays.'], ['Gestion locative', 'L’agence suit votre bien pendant toute la location.'], ['Recherche de locataires', 'L’agence trouve et présente les candidats.'], ['Encaissement des loyers', 'Les loyers sont collectés et chaque date de paiement est contrôlée.'], ['Appartements et villas meublés', 'À Abidjan, à Dakar, à Praia et à Sal.']] },
   { slug: 'architecture', nav: 'Architecture', title: 'Architecture et construction', img: 'grue.jpg', alt: 'Grue de chantier au-dessus d’un immeuble en béton en construction', ic: 'architecture',
-    h1: 'Plans 2D et 3D, architecture et suivi de chantier',
-    lead: `L’agence dessine vos plans en 2D et en 3D à partir de 200${N}000${N}FCFA, conçoit l’architecture extérieure et intérieure, puis suit le chantier du gros œuvre à la finition.`,
-    cta: ['Voir les tarifs', 'visite-devis.html'],
-    facts: [['Plans 2D et 3D', `À partir de 200${N}000${N}FCFA`], ['Chantier', 'Du gros œuvre à la finition'], ['Tarif', 'Varie selon le projet']],
-    h2: 'De la première esquisse à la remise des clés', sub: 'Le prix des plans varie selon le projet. Il est fixé après la visite.',
-    rows: [['Architecture extérieure', 'Façades et volumes de votre maison ou de votre immeuble.'], ['Architecture d’intérieur', 'Distribution des pièces, du gros œuvre à la décoration.'], ['Plans 2D et 3D', 'Conception des plans de votre projet.', `À partir de 200${N}000${N}FCFA`], ['Gros œuvre', 'Fondations, structure et maçonnerie.'], ['Suivi de chantier', 'Du gros œuvre à la finition.'], ['Rénovation', 'Reprise d’un bâtiment existant.'], ['Fin de chantier', 'Reprise d’un chantier à terminer.']] },
-  { slug: 'installations', nav: 'Installations', title: 'Installations et second œuvre', img: 'plombier.jpg', alt: 'Mains d’un plombier serrant un raccord sur une canalisation', ic: 'travaux',
-    h1: 'Installations et travaux de second œuvre',
-    lead: `Froid, électricité, plomberie, menuiserie, peinture, carrelage, staff et baies vitrées${N}: l’agence réunit les corps de métier pour équiper et finir votre logement.`,
-    cta: ['Écrire sur WhatsApp', wa('Bonjour, je souhaite un devis pour des travaux.')],
-    facts: [['Corps de métier', '8, du froid aux baies vitrées'], ['Devis', 'Après une visite du logement'], ['Zone', 'Abidjan et intérieur du pays']],
-    h2: 'Les installations réalisées', sub: 'Chaque prestation est chiffrée sur devis, après une visite du logement.',
-    rows: [['Froid et climatisation', 'Installation des équipements de froid.'], ['Électricité', 'Installation électrique du logement.'], ['Plomberie', 'Alimentation en eau et sanitaires.'], ['Menuiserie', 'Portes, fenêtres et ouvrages en bois.'], ['Peinture', 'Murs et plafonds, intérieur et extérieur.'], ['Carrelage', 'Sols et murs.'], ['Staff', 'Plafonds et décors en staff.'], ['Baies vitrées', 'Fourniture et pose.']] },
-  { slug: 'amenagement-decoration', nav: 'Décoration', title: 'Aménagement et décoration', img: 'real/pole-deco.jpg', alt: 'Espace pédicure d’un institut de beauté aménagé par l’agence : mur texturé rétroéclairé, fauteuils blancs et plantes', ic: 'duplex',
-    h1: 'Aménagement, décoration et ébénisterie sur mesure',
-    lead: `L’agence aménage et décore votre intérieur. Ses artisans fabriquent sur mesure vos portes, dressings, lits et cuisines européennes, et s’occupent aussi de vos espaces verts.`,
+    h1: 'Plans, construction et suivi de chantier',
+    lead: `L’agence conçoit vos plans en 2D et en 3D à partir de 200${N}000${N}FCFA, construit villas et bâtiments, coordonne le chantier et réhabilite les constructions existantes.`,
+    cta: ['Demander un devis', 'visite-devis.html'],
+    facts: [['Plans 2D et 3D', `À partir de 200${N}000${N}FCFA`], ['Construction', 'Villas et bâtiments'], ['Chantier', 'Suivi et coordination']],
+    h2: 'De la première esquisse à la remise des clés', sub: 'Le prix des plans et des travaux varie selon le projet. Il est fixé après la visite.',
+    rows: [['Conception de plans 2D et 3D', 'Les plans de votre projet, en deux et trois dimensions.', `Dès 200${N}000${N}FCFA`], ['Construction de villas et bâtiments', 'Du gros œuvre à la finition.'], ['Suivi et coordination de chantiers', 'Un suivi des travaux et des corps de métier jusqu’à la livraison.'], ['Réhabilitation et rénovation', 'Remise en état et modernisation de constructions existantes.']] },
+  { slug: 'immobilier', nav: 'Immobilier', title: 'Immobilier', img: 'remise-cles.jpg', alt: 'Remise d’une clé de maison, suivie d’une poignée de main', ic: 'transactions',
+    h1: 'Vente, achat, location et gestion de biens',
+    lead: `L’agence vend, achète et loue des biens, gère votre patrimoine immobilier et propose des séjours courts et des locations meublées.`,
+    cta: ['Voir les biens', 'biens.html'],
+    facts: [['Transactions', 'Vente et achat de biens'], ['Location', 'Location et gestion locative'], ['Meublés', 'Séjours courts et au mois']],
+    h2: 'Les services immobiliers', sub: 'Chaque bien du catalogue porte une référence. Donnez-la au téléphone ou sur WhatsApp, l’agence retrouve le bien tout de suite.',
+    rows: [['Vente et achat de biens immobiliers', 'Terrains, villas, duplex et appartements.'], ['Location et gestion locative', 'Recherche de locataires, suivi de la location et des loyers.'], ['Gestion de patrimoine immobilier', 'Votre patrimoine suivi et valorisé dans la durée.'], ['Séjours courts et locations meublées', 'Logements meublés à la nuit ou au mois.']] },
+  { slug: 'amenagement-decoration', nav: 'Décoration', title: 'Aménagement et décoration', img: 'real/pole-deco.jpg', alt: 'Espace pédicure d’un institut de beauté aménagé par l’agence : mur texturé rétroéclairé, fauteuils blancs et plantes', ic: 'travaux',
+    h1: 'Architecture d’intérieur, aménagement et décoration',
+    lead: `L’agence conçoit et aménage vos espaces, les décore, installe vos cuisines et fabrique sur mesure vos dressings et votre mobilier.`,
     cta: ['Écrire sur WhatsApp', wa('Bonjour, je souhaite un devis d’aménagement.')],
-    facts: [['Sur mesure', 'Portes, dressings, lits, cuisines'], ['Artisans', 'Qualifiés'], ['Extérieur', 'Paysagisme et jardinage']],
-    h2: 'L’excellence dans chaque détail', sub: 'L’art de l’ébénisterie sur mesure, réalisé par des artisans qualifiés.',
-    rows: [['Aménagement intérieur', 'Agencement des pièces du logement.'], ['Décoration d’intérieur', 'Choix des matières, des couleurs et du mobilier.'], ['Faux plafonds et éclairage', 'Plafonds, arches et murs sculptés avec éclairage LED intégré.'], ['Cuisines européennes', 'Fabriquées et posées sur mesure.'], ['Dressings sur mesure', 'Adaptés à la pièce et à vos rangements.'], ['Portes et lits sur mesure', 'Ébénisterie réalisée par des artisans qualifiés.'], ['Paysagisme', 'Création de vos espaces verts.'], ['Jardinage', 'Entretien de vos espaces verts.']] },
-  { slug: 'entretien-securite', nav: 'Entretien', title: 'Entretien et sécurité', img: 'nettoyage.jpg', alt: 'Un agent nettoie une grande baie vitrée avec une raclette télescopique', ic: 'nettoyage',
-    h1: 'Nettoyage et sécurité de vos bâtiments à Abidjan',
-    lead: `L’agence nettoie les bureaux, les appartements et les villas meublés, les fins de chantier et les locaux d’entreprises privées et publiques. Elle assure aussi la sécurité des bâtiments.`,
-    cta: ['Écrire sur WhatsApp', wa('Bonjour, je souhaite un devis de nettoyage.')],
-    facts: [['Particuliers', 'Appartements et villas meublés'], ['Entreprises', 'Privées et publiques'], ['Chantiers', 'Nettoyage de fin de chantier']],
-    h2: 'Les services aux bâtiments', sub: 'L’offre de sécurité est précisée dans le devis, selon le bâtiment.',
-    rows: [['Nettoyage de bureaux', 'Pour les entreprises privées et publiques.'], ['Nettoyage d’appartements meublés', 'Entre deux locations ou à la demande.'], ['Nettoyage de villas meublées', 'Entre deux locations ou à la demande.'], ['Nettoyage de fin de chantier', 'Le logement livré propre, prêt à habiter.'], ['Entreprises privées et publiques', 'Entretien régulier des locaux.'], ['Sécurité des bâtiments', 'Protection de vos bâtiments.']] },
+    facts: [['Intérieur', 'Architecture et décoration'], ['Cuisines', 'Conception et installation'], ['Sur mesure', 'Dressings et mobilier']],
+    h2: 'L’excellence dans chaque détail', sub: 'Chaque aménagement est chiffré sur devis, après une visite des lieux.',
+    rows: [['Architecture d’intérieur', 'Distribution et conception de vos espaces intérieurs.'], ['Aménagement d’espaces', 'Agencement des pièces, des bureaux et des commerces.'], ['Décoration intérieure', 'Choix des matières, des couleurs, de la lumière et du mobilier.'], ['Conception et installation de cuisines', 'Votre cuisine dessinée, fabriquée et posée.'], ['Dressing et mobilier sur mesure', 'Dressings, lits, rangements et meubles faits pour votre espace.']] },
+  { slug: 'procedures-foncieres', nav: 'Procédures', title: 'Procédures administratives et foncières', img: 'plan.jpg', alt: 'Plans d’architecte d’un logement posés sur une table', ic: 'devis',
+    h1: 'Permis de construire, ACD et sécurisation foncière',
+    lead: `L’agence suit vos démarches administratives et foncières${N}: obtention du permis de construire, Arrêté de Concession Définitive (ACD), régularisation et sécurisation de vos biens.`,
+    cta: ['Écrire sur WhatsApp', wa('Bonjour, je souhaite être accompagné pour une procédure foncière.')],
+    facts: [['Permis', 'Suivi jusqu’à l’obtention'], ['ACD', 'Accompagnement des démarches'], ['Foncier', 'Régularisation et sécurisation']],
+    h2: 'Vos démarches, suivies jusqu’au bout', sub: 'Chaque dossier est étudié avant de vous indiquer les pièces à réunir et les délais.',
+    rows: [['Suivi des procédures jusqu’à l’obtention du permis de construire', 'Le dossier est monté et suivi jusqu’à la délivrance du permis.'], ['Accompagnement dans les démarches d’obtention de l’Arrêté de Concession Définitive (ACD)', 'L’agence vous accompagne à chaque étape de la procédure.'], ['Assistance dans la régularisation et la sécurisation foncière des biens immobiliers', 'Pour un bien aux papiers en règle et protégé.']] },
 ];
 const sid = t => t.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
 const SERVICES = POLES.map(p => ({ titre: p.title, ic: p.ic, lien: `${p.slug}.html`, items: p.rows.map(r => r[0]) }));
@@ -219,7 +212,7 @@ const footer = ({ h2 = 'Parlons de votre projet', line = `La visite coûte 50${N
     </ul>
     <div class="pied__marque">
       <a class="nav__logo" href="index.html"><img class="logo" src="assets/logo-sombre.png" width="888" height="360" alt="Agence R-Emmanuel SARL"></a>
-      <p>Construire, aménager, vendre, louer, gérer et entretenir : une seule agence pour tout le parcours de votre logement.</p>
+      <p>Construire, aménager, architecture d’intérieur, rénover, vendre, louer et gérer : une seule agence pour tout le parcours de votre logement.</p>
       <p class="pied__liens"><a href="realisations.html">Réalisations</a> · <a href="agence.html">L’agence</a> · <a href="contact.html">Contact</a> · <a href="visite-devis.html">Visite et devis</a></p>
     </div>
   </div>
@@ -229,7 +222,7 @@ const footer = ({ h2 = 'Parlons de votre projet', line = `La visite coûte 50${N
   </div>
   <div class="wrap pied__legal">
     <span>&copy; 2026 Agence R-Emmanuel SARL. Tous droits réservés.</span>
-    <span>Votre logement, on le voit comme vous.</span>
+    <span>R-Emmanuel Immobilier, votre logement on le voit comme vous${N}!</span>
   </div>
 </footer>
 
@@ -266,7 +259,7 @@ const heroStatement = ({ h1, lead, btns, facts, img, alt = '', eyebrow = 'Agence
 /* ------------------------------------------------------------------ accueil */
 page('index.html', {
   title: `${NAME} : agence immobilière à Cocody Angré, Abidjan`,
-  desc: `Achat, vente, location, gestion, plans 2D et 3D, travaux et nettoyage : l’Agence R-Emmanuel SARL suit votre logement à Abidjan et en Côte d’Ivoire.`,
+  desc: `Architecture et construction, immobilier, aménagement et décoration, procédures foncières : l’Agence R-Emmanuel SARL, un partenaire unique pour vos projets immobiliers à Abidjan.`,
 }, '', `
 <div class="ecran" id="ecran" role="dialog" aria-modal="true" aria-labelledby="ecran-h">
   <img class="ecran__fond" src="assets/img/accueil-mobile.jpg" alt="" aria-hidden="true">
@@ -297,15 +290,18 @@ page('index.html', {
       <img class="hx__bg" src="assets/img/real/accueil-villa.jpg" alt="Salon d’une villa aménagée par l’agence : canapés, meuble TV éclairé et sol en marbre" fetchpriority="high">
     </div>
     <div class="wrap hx__in">
-      <p class="eyebrow">Votre logement, on le voit comme vous</p>
+      <p class="eyebrow">R-Emmanuel Immobilier, votre logement on le voit comme vous${N}!</p>
       <h1 id="hero-h">Agence immobilière à <em>Cocody Angré</em>, Abidjan</h1>
-      <p class="hx__lead">Construire, aménager, vendre, louer, gérer et entretenir${N}: l’Agence R-Emmanuel suit votre logement d’un bout à l’autre, du gros œuvre à la décoration.</p>
-      <div class="btn-row"><a class="btn btn--primary" href="visite-devis.html">${MAIN}${arrow}</a><a class="btn btn--secondary" href="biens.html">Voir les biens${arrow}</a></div>
+      <p class="hx__lead">Un partenaire unique pour tous vos projets immobiliers${N}: nous vous accompagnons à chaque étape pour concevoir, réaliser et valoriser votre patrimoine.</p>
+      <div class="btn-row"><a class="btn btn--primary" href="visite-devis.html">${MAIN}${arrow}</a><a class="btn btn--secondary" href="#services">Découvrir nos services${arrow}</a></div>
       <ul class="gages">
-        <li>Agence R-Emmanuel SARL</li>
-        <li>Bureau à Cocody Angré, Abidjan</li>
-        <li>Tarifs de visite affichés</li>
-        <li>Réponse par téléphone et WhatsApp</li>
+        <li>Construire</li>
+        <li>Aménager</li>
+        <li>Architecture d’intérieur</li>
+        <li>Rénover</li>
+        <li>Vendre</li>
+        <li>Louer</li>
+        <li>Gérer</li>
       </ul>
     </div>
     <div class="wrap">
@@ -344,6 +340,19 @@ page('index.html', {
     </div>
   </section>
 
+  <section class="bande ground-inverse" id="meubles-residences" aria-labelledby="meubles-h">
+    <div class="wrap">
+      <div class="tete tete--large">
+        <p class="eyebrow">Résidences meublées</p>
+        <h2 id="meubles-h">Toutes nos résidences meublées</h2>
+        <p>Studios, 2 pièces, 3 pièces et villas, meublés et prêts à vivre, pour un séjour court ou une location au mois.</p>
+      </div>
+      <div class="cats cats--4">
+        ${[['Studios meublés', 'real/a5.jpg', 'Chambre meublée : lit, armoire en bois et télévision murale'], ['2 pièces meublés', 'real/a1.jpg', 'Salon et salle à manger ouverts d’un appartement meublé'], ['3 pièces meublés', 'real/a2.jpg', 'Table à manger dressée pour six dans un appartement meublé'], ['Villas meublées', 'real/v1.jpg', 'Salon de villa : canapé d’angle, meuble TV et faux plafond à caissons']].map(([n, img, alt]) => `<a class="cat" href="biens.html#meubles"><span class="cat__img"><img src="assets/img/${img}" alt="${alt}" loading="lazy"></span><span class="cat__txt"><strong>${n}</strong><small>Meublés et prêts à vivre</small></span></a>`).join('\n        ')}
+      </div>
+    </div>
+  </section>
+
   <section class="bande ground-inverse" id="confiance" aria-labelledby="confiance-h">
     <div class="wrap">
       <div class="tete tete--large">
@@ -352,14 +361,14 @@ page('index.html', {
         <p>L’Agence R-Emmanuel est une SARL installée à Cocody Angré. Ses prix de visite sont publics et vous savez à qui parler, du premier appel à la remise des clés.</p>
       </div>
       <dl class="stats">
-        <div>${icon('nettoyage', 'sic')}<p class="stats__label">Services</p><dt>5 pôles</dt><dd>Du terrain à l’entretien du logement</dd></div>
+        <div>${icon('nettoyage', 'sic')}<p class="stats__label">Services</p><dt>4 pôles</dt><dd>De la recherche foncière à la gestion du patrimoine</dd></div>
         <div>${icon('devis', 'sic')}<p class="stats__label">Visite et devis</p><dt>50${N}000 <small>FCFA</small></dt><dd>Dans le Grand Abidjan, déduits du marché</dd></div>
         <div>${icon('architecture', 'sic')}<p class="stats__label">Plans 2D et 3D</p><dt><small>dès</small> 200${N}000 <small>FCFA</small></dt><dd>Le tarif varie selon le projet</dd></div>
         <div>${icon('villa', 'sic')}<p class="stats__label">Présence</p><dt>3 pays</dt><dd>Côte d’Ivoire, Sénégal, Cap-Vert</dd></div>
       </dl>
       <ul class="engagements">
         <li><strong>Des prix annoncés avant la visite</strong><span>50${N}000${N}FCFA dans le Grand Abidjan, 100${N}000${N}FCFA ailleurs, déduits du coût global si vous confiez le marché.</span></li>
-        <li><strong>Un seul interlocuteur</strong><span>Achat, plans, chantier, décoration et entretien sont suivis par la même agence.</span></li>
+        <li><strong>Un seul interlocuteur</strong><span>Foncier, plans, chantier, décoration, vente et gestion sont suivis par la même agence.</span></li>
         <li><strong>Des visites accompagnées</strong><span>Chaque bien se visite sur rendez-vous, avec un membre de l’agence.</span></li>
         <li><strong>Une équipe sur le terrain</strong><span>L’agence est présente sur ses chantiers, du gros œuvre à la finition.</span></li>
       </ul>
@@ -371,7 +380,7 @@ page('index.html', {
       <div class="tete tete--large">
         <p class="eyebrow">Nos services</p>
         <h2 id="services-h">Tous les services de l’agence</h2>
-        <p>De l’achat d’un terrain à l’entretien du logement fini${N}: ${SERVICES.reduce((n, g) => n + g.items.length, 0)} prestations, une seule agence.</p>
+        <p>De la recherche foncière à la gestion de votre patrimoine${N}: ${SERVICES.reduce((n, g) => n + g.items.length, 0)} prestations, une seule agence.</p>
       </div>
       <div class="services">
         ${SERVICES.map(g => `<article class="service">
@@ -392,7 +401,7 @@ page('index.html', {
     <div class="wrap duo">
       <div class="tete">
         <p class="eyebrow">Nos réalisations</p>
-        <h2 id="sf-h">L’excellence dans chaque détail</h2>
+        <h2 id="sf-h">Nos chantiers, du gros œuvre à l’aménagement</h2>
         <p>Faux plafonds lumineux, dressings éclairés, salons et cuisines${N}: des chantiers récents de l’agence, photographiés sur place.</p>
         <a class="btn btn--secondary" href="realisations.html">Voir nos réalisations${arrow}</a>
       </div>
@@ -748,9 +757,9 @@ page('agence.html', {
 <main id="top">
 ${heroStatement({
   h1: 'Une agence immobilière ivoirienne, à Cocody Angré', img: 'terrain.jpg', alt: 'Une membre de l’équipe en casque et gilet de l’agence, sur un chantier', eyebrow: 'L’agence',
-  lead: `L’Agence R-Emmanuel SARL couvre tout le parcours d’un logement${N}: construire, aménager, vendre, louer, gérer et entretenir. Elle est dirigée par une femme, présente sur les chantiers.`,
+  lead: `Un partenaire unique pour tous vos projets immobiliers. De la recherche foncière à la sécurisation de vos biens, de la conception architecturale à la construction, de l’aménagement à la décoration, jusqu’à la vente, la location et la gestion immobilière${N}: l’agence vous accompagne à chaque étape pour concevoir, réaliser et valoriser votre patrimoine.`,
   btns: `<a class="btn btn--primary" href="visite-devis.html">${MAIN}${arrow}</a><a class="btn btn--secondary" href="contact.html">Contacter l’agence</a>`,
-  facts: [['Raison sociale', 'Agence R-Emmanuel SARL'], ['Siège', 'Cocody Angré, Abidjan'], ['Services', '5 pôles'], ['Pays', 'Côte d’Ivoire, Sénégal, Cap-Vert']],
+  facts: [['Raison sociale', 'Agence R-Emmanuel SARL'], ['Siège', 'Cocody Angré, Abidjan'], ['Services', '4 pôles'], ['Pays', 'Côte d’Ivoire, Sénégal, Cap-Vert']],
 })}
 
   <section class="bande ground-inverse" id="valeurs" aria-labelledby="valeurs-h">
@@ -777,7 +786,7 @@ ${heroStatement({
         <h2 id="zones-h">Les zones d’intervention</h2>
       </div>
       <ul class="zones">
-        <li><span class="zones__nom">Grand Abidjan</span><span class="zones__quoi">Les cinq pôles, depuis l’agence de Cocody Angré</span></li>
+        <li><span class="zones__nom">Grand Abidjan</span><span class="zones__quoi">Les quatre pôles, depuis l’agence de Cocody Angré</span></li>
         <li><span class="zones__nom">Intérieur de la Côte d’Ivoire</span><span class="zones__quoi">Transactions, plans, chantiers et travaux</span></li>
         <li><span class="zones__nom">Dakar, Sénégal</span><span class="zones__quoi">Appartements et villas meublés</span></li>
         <li><span class="zones__nom">Praia et Sal, Cap-Vert</span><span class="zones__quoi">Appartements et villas meublés</span></li>
@@ -834,7 +843,7 @@ page('realisations.html', {
 }, 'realisations', `
 <main id="top">
 ${heroStatement({
-  h1: 'Nos réalisations, photographiées sur place', img: 'real/proj-villa.jpg', alt: 'Salon d’une villa aménagée par l’agence : fauteuil, canapé d’angle et meuble TV éclairé', eyebrow: 'Réalisations',
+  h1: 'Nos chantiers, du gros œuvre à l’aménagement', img: 'real/proj-villa.jpg', alt: 'Salon d’une villa aménagée par l’agence : fauteuil, canapé d’angle et meuble TV éclairé', eyebrow: 'Réalisations',
   lead: `Trois chantiers récents de l’agence${N}: un institut de beauté, une villa et un appartement meublé. Toutes les photos ont été prises chez nos clients.`,
   btns: `<a class="btn btn--primary" href="visite-devis.html">${MAIN}${arrow}</a><a class="btn btn--secondary" href="${wa('Bonjour, j’ai vu vos réalisations et je souhaite un devis.')}">Écrire sur WhatsApp</a>`,
   facts: CHANTIERS.map(c => [c.nom, c.quoi]),
