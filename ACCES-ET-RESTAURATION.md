@@ -68,9 +68,9 @@ Sur vercel.com : « Add New… → Project », importer le dépôt GitHub. Aucun
 
 ## 8. À valider avec le client avant la mise en ligne définitive
 
-- Les 12 biens et leurs prix sont des exemples à remplacer par les vrais biens.
+- Ajouter les vrais biens de l’agence (les exemples ont été retirés le 14/12/2026).
 - Textes des 3 chantiers (page Réalisations) et prestation « Faux plafonds et éclairage » ajoutée d'après les photos.
-- Droits des photos d'illustration qui ne viennent pas du client.
+- Les photos d’illustration ont été retirées : le site n’utilise plus que les photos de la cliente (et la photo de fond mobile fournie par Yannick).
 - Engagements « visites accompagnées » et « un seul interlocuteur ».
 - Adresse exacte (7e ou 8e tranche).
 - Le site est masqué de Google (noindex) : à retirer pour la vraie mise en ligne (balise `robots` dans `src/build.mjs`, `dist/robots.txt`, en-tête dans `vercel.json`).

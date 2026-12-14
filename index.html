@@ -37,7 +37,7 @@
   --ly-scale: 1.12;
 }
 </style>
-<link rel="stylesheet" href="assets/site.css?v=066c6c98">
+<link rel="stylesheet" href="assets/site.css?v=f9dc2856">
 <script>try{if(sessionStorage.getItem('rem-ecran'))document.documentElement.classList.add('ecran-vu')}catch(e){}</script>
 <script>document.documentElement.classList.add('js-anim');setTimeout(()=>{if(!window.__anim)document.documentElement.classList.remove('js-anim')},2500)</script>
 </head>
@@ -75,7 +75,7 @@
         <a class="nav__link" href="biens.html">Biens immobiliers <svg class="chev" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5l3 3 3-3" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
         <div class="nav__menu nav__menu--biens">
           <div class="wrap mega mega--biens">
-            <a class="mega__cat" href="biens.html#sejours"><img class="mega__vig" src="assets/img/real/cat-sejours.jpg" alt="" loading="lazy"><span><strong>Séjours courts</strong><small>Meublés à la nuit, façon Airbnb</small></span></a><a class="mega__cat" href="biens.html#meubles"><img class="mega__vig" src="assets/img/real/cat-meubles.jpg" alt="" loading="lazy"><span><strong>Appartements meublés</strong><small>Location au mois, prêts à vivre</small></span></a><a class="mega__cat" href="biens.html#appartements"><img class="mega__vig" src="assets/img/immeuble.jpg" alt="" loading="lazy"><span><strong>Appartements à louer</strong><small>Logements vides, du studio au 4 pièces</small></span></a><a class="mega__cat" href="biens.html#maisons-louer"><img class="mega__vig" src="assets/img/villa-blanche.jpg" alt="" loading="lazy"><span><strong>Maisons à louer</strong><small>Villas et duplex en location</small></span></a><a class="mega__cat" href="biens.html#maisons-vendre"><img class="mega__vig" src="assets/img/duplex-facade.jpg" alt="" loading="lazy"><span><strong>Maisons en vente</strong><small>Villas et duplex à acheter</small></span></a><a class="mega__cat" href="biens.html#terrains"><img class="mega__vig" src="assets/img/terrain-parcelles.jpg" alt="" loading="lazy"><span><strong>Terrains en vente</strong><small>Parcelles à Abidjan et à l’intérieur</small></span></a>
+            <a class="mega__cat" href="biens.html#sejours"><img class="mega__vig" src="assets/img/real/cat-sejours.jpg" alt="Salon d’un appartement meublé : canapés orange, tables basses rondes et tapis" loading="lazy"><span><strong>Séjours courts</strong><small>Meublés à la nuit, façon Airbnb</small></span></a><a class="mega__cat" href="biens.html#meubles"><img class="mega__vig" src="assets/img/real/cat-meubles.jpg" alt="Table à manger dressée pour six dans un appartement meublé" loading="lazy"><span><strong>Appartements meublés</strong><small>Location au mois, prêts à vivre</small></span></a><a class="mega__cat" href="biens.html#appartements"><span class="mega__vig cat__ic" aria-hidden="true"><span class="cat__icw" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M6 20V4.5h12V20"/><path d="M4 20h16"/><path d="M9.5 8h1M13.5 8h1M9.5 11.5h1M13.5 11.5h1M9.5 15h1M13.5 15h1"/></svg></span></span><span><strong>Appartements à louer</strong><small>Logements vides, du studio au 4 pièces</small></span></a><a class="mega__cat" href="biens.html#maisons-louer"><span class="mega__vig cat__ic" aria-hidden="true"><span class="cat__icw" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3.5 11.5 12 5l8.5 6.5"/><path d="M6 10v9h12v-9"/><path d="M10 19v-5h4v5"/></svg></span></span><span><strong>Maisons à louer</strong><small>Villas et duplex en location</small></span></a><a class="mega__cat" href="biens.html#maisons-vendre"><span class="mega__vig cat__ic" aria-hidden="true"><span class="cat__icw" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3.5 12 9 7.5l3 2.4"/><path d="M5 11v8h14v-8"/><path d="M11 10.5 15.5 7l5 4"/><path d="M12 19v-4h3v4"/></svg></span></span><span><strong>Maisons en vente</strong><small>Villas et duplex à acheter</small></span></a><a class="mega__cat" href="biens.html#terrains"><span class="mega__vig cat__ic" aria-hidden="true"><span class="cat__icw" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 17.5 8 7l8 2 4 8.5z"/><path d="M8 7v-3M16 9V6"/></svg></span></span><span><strong>Terrains en vente</strong><small>Parcelles à Abidjan et à l’intérieur</small></span></a>
             <a class="mega__tous" href="biens.html">Voir tous les biens</a>
           </div>
         </div>
@@ -142,11 +142,8 @@
           <button type="button" data-tx="v" aria-pressed="false">Acheter</button>
           <button type="button" data-tx="l" aria-pressed="false">Louer</button>
         </div>
-        <div class="field"><label for="r-type">Type de bien</label><select id="r-type"><option value="0">Tous les types</option><option value="1">Villa</option><option value="2">Appartement</option><option value="3">Terrain</option><option value="4">Duplex</option></select></div>
-        <div class="field"><label for="r-ville">Ville</label><select id="r-ville"><option value="0">Toutes les villes</option><option value="1">Abidjan</option><option value="2">Bingerville</option><option value="3">Grand-Bassam</option><option value="4">Dakar</option><option value="5">Praia</option><option value="6">Yamoussoukro</option></select></div>
-        <div class="field"><label for="r-prix">Budget maximum</label><select id="r-prix"><option value="0">Sans limite</option><option value="50000">50 000 FCFA</option><option value="300000">300 000 FCFA</option><option value="1000000">1 000 000 FCFA</option><option value="30000000">30 000 000 FCFA</option><option value="100000000">100 000 000 FCFA</option><option value="200000000">200 000 000 FCFA</option></select></div>
-        <a class="btn btn--primary recherche__go" id="r-go" href="biens.html">Rechercher<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a>
-        <p class="recherche__n" id="r-n" role="status">12 biens d’exemple au catalogue</p>
+        <div class="field"><label for="r-cat">Catégorie</label><select id="r-cat"><option value="sejours" data-tx="l">Séjours courts</option><option value="meubles" data-tx="l">Appartements meublés</option><option value="appartements" data-tx="l">Appartements à louer</option><option value="maisons-louer" data-tx="l">Maisons à louer</option><option value="maisons-vendre" data-tx="v">Maisons en vente</option><option value="terrains" data-tx="v">Terrains en vente</option></select></div>
+        <a class="btn btn--primary recherche__go" id="r-go" href="biens.html#sejours">Voir les biens<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a>
       </form>
     </div>
   </section>
@@ -156,42 +153,15 @@
       <div class="tete tete--large">
         <p class="eyebrow">Nos biens</p>
         <h2 id="biens-h">Trouvez le bien qu’il vous faut</h2>
-        <p>Choisissez une catégorie pour voir les biens correspondants. Les fiches et leurs photos sont des exemples.</p>
+        <p>Choisissez une catégorie pour voir les biens disponibles, ou écrivez à l’agence pour connaître les disponibilités.</p>
       </div>
       <div class="cats">
-        <a class="cat" href="biens.html#sejours"><span class="cat__img"><img src="assets/img/real/cat-sejours.jpg" alt="Salon d’un appartement meublé : canapés orange, tables basses rondes et tapis" loading="lazy"><em>3 biens</em></span><span class="cat__txt"><strong>Séjours courts</strong><small>Meublés à la nuit, façon Airbnb</small></span></a>
-        <a class="cat" href="biens.html#meubles"><span class="cat__img"><img src="assets/img/real/cat-meubles.jpg" alt="Table à manger dressée pour six dans un appartement meublé" loading="lazy"><em>2 biens</em></span><span class="cat__txt"><strong>Appartements meublés</strong><small>Location au mois, prêts à vivre</small></span></a>
-        <a class="cat" href="biens.html#appartements"><span class="cat__img"><img src="assets/img/immeuble.jpg" alt="Façade d’un immeuble résidentiel beige aux balcons arrondis" loading="lazy"><em>1 bien</em></span><span class="cat__txt"><strong>Appartements à louer</strong><small>Logements vides, du studio au 4 pièces</small></span></a>
-        <a class="cat" href="biens.html#maisons-louer"><span class="cat__img"><img src="assets/img/villa-blanche.jpg" alt="Villa blanche à étage avec piscine, derrière des cocotiers" loading="lazy"><em>2 biens</em></span><span class="cat__txt"><strong>Maisons à louer</strong><small>Villas et duplex en location</small></span></a>
-        <a class="cat" href="biens.html#maisons-vendre"><span class="cat__img"><img src="assets/img/duplex-facade.jpg" alt="Maison contemporaine en bois et pierre, palmiers devant l’entrée" loading="lazy"><em>2 biens</em></span><span class="cat__txt"><strong>Maisons en vente</strong><small>Villas et duplex à acheter</small></span></a>
-        <a class="cat" href="biens.html#terrains"><span class="cat__img"><img src="assets/img/terrain-parcelles.jpg" alt="Vue aérienne de parcelles délimitées en bordure de ville" loading="lazy"><em>2 biens</em></span><span class="cat__txt"><strong>Terrains en vente</strong><small>Parcelles à Abidjan et à l’intérieur</small></span></a>
-      </div>
-      <div class="section-head--split biens__une">
-        <div><h3>À la une</h3></div>
-        <a class="link" href="biens.html">Voir tous les biens</a>
-      </div>
-      <div class="trio">
-        <a class="card bien " href="bien-rem-001.html" data-cat="maisons-vendre" data-tx="Vente" data-type="Villa" data-ville="Abidjan" data-ch="4" data-meuble="non" data-prix="185000000">
-            <div class="bien__panel"><img src="assets/img/duplex-facade.jpg" alt="Photo d’illustration d’un intérieur" loading="lazy"><span class="bien__tags"><span class="tagx">Vente</span><span class="tagx tagx--ok">Disponible</span></span></div>
-            <p class="t-label muted">REM-001 · Cocody Angré</p>
-            <h3>Villa duplex 5 pièces</h3>
-            <p class="bien__meta">320 m² · 4 chambres · Non meublé</p>
-            <p class="bien__prix"><span data-assumed>185 000 000 FCFA</span></p>
-          </a>
-        <a class="card bien " href="bien-rem-011.html" data-cat="sejours" data-tx="Location" data-type="Appartement" data-ville="Abidjan" data-ch="1" data-meuble="oui" data-prix="30000">
-            <div class="bien__panel"><img src="assets/img/studio-meuble.jpg" alt="Photo d’illustration d’un intérieur" loading="lazy"><span class="bien__tags"><span class="tagx">Location</span><span class="tagx tagx--ok">Disponible</span></span></div>
-            <p class="t-label muted">REM-011 · Cocody Angré</p>
-            <h3>Studio meublé</h3>
-            <p class="bien__meta">35 m² · 1 chambre · Meublé</p>
-            <p class="bien__prix"><span data-assumed>30 000 FCFA</span> <span class="muted">par nuit</span></p>
-          </a>
-        <a class="card bien " href="bien-rem-003.html" data-cat="terrains" data-tx="Vente" data-type="Terrain" data-ville="Bingerville" data-ch="0" data-meuble="non" data-prix="25000000">
-            <div class="bien__panel"><img src="assets/img/terrain-parcelles.jpg" alt="Photo d’illustration d’un intérieur" loading="lazy"><span class="bien__tags"><span class="tagx">Vente</span><span class="tagx tagx--ok">Disponible</span></span></div>
-            <p class="t-label muted">REM-003 · Bingerville</p>
-            <h3>Terrain de 500 m²</h3>
-            <p class="bien__meta">500 m²</p>
-            <p class="bien__prix"><span data-assumed>25 000 000 FCFA</span></p>
-          </a>
+        <a class="cat" href="biens.html#sejours"><span class="cat__img"><img class="" src="assets/img/real/cat-sejours.jpg" alt="Salon d’un appartement meublé : canapés orange, tables basses rondes et tapis" loading="lazy"></span><span class="cat__txt"><strong>Séjours courts</strong><small>Meublés à la nuit, façon Airbnb</small></span></a>
+        <a class="cat" href="biens.html#meubles"><span class="cat__img"><img class="" src="assets/img/real/cat-meubles.jpg" alt="Table à manger dressée pour six dans un appartement meublé" loading="lazy"></span><span class="cat__txt"><strong>Appartements meublés</strong><small>Location au mois, prêts à vivre</small></span></a>
+        <a class="cat" href="biens.html#appartements"><span class="cat__img"><span class=" cat__ic" aria-hidden="true"><span class="cat__icw" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M6 20V4.5h12V20"/><path d="M4 20h16"/><path d="M9.5 8h1M13.5 8h1M9.5 11.5h1M13.5 11.5h1M9.5 15h1M13.5 15h1"/></svg></span></span></span><span class="cat__txt"><strong>Appartements à louer</strong><small>Logements vides, du studio au 4 pièces</small></span></a>
+        <a class="cat" href="biens.html#maisons-louer"><span class="cat__img"><span class=" cat__ic" aria-hidden="true"><span class="cat__icw" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3.5 11.5 12 5l8.5 6.5"/><path d="M6 10v9h12v-9"/><path d="M10 19v-5h4v5"/></svg></span></span></span><span class="cat__txt"><strong>Maisons à louer</strong><small>Villas et duplex en location</small></span></a>
+        <a class="cat" href="biens.html#maisons-vendre"><span class="cat__img"><span class=" cat__ic" aria-hidden="true"><span class="cat__icw" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3.5 12 9 7.5l3 2.4"/><path d="M5 11v8h14v-8"/><path d="M11 10.5 15.5 7l5 4"/><path d="M12 19v-4h3v4"/></svg></span></span></span><span class="cat__txt"><strong>Maisons en vente</strong><small>Villas et duplex à acheter</small></span></a>
+        <a class="cat" href="biens.html#terrains"><span class="cat__img"><span class=" cat__ic" aria-hidden="true"><span class="cat__icw" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 17.5 8 7l8 2 4 8.5z"/><path d="M8 7v-3M16 9V6"/></svg></span></span></span><span class="cat__txt"><strong>Terrains en vente</strong><small>Parcelles à Abidjan et à l’intérieur</small></span></a>
       </div>
     </div>
   </section>
@@ -308,18 +278,16 @@
 </main>
 <script>
 (() => {
-  const B = [["v",1,1,185000000],["l",2,1,900000],["v",3,2,25000000],["v",1,3,95000000],["l",2,1,250000],["l",2,4,45000],["l",2,5,40000],["l",4,1,1200000],["v",3,6,12000000],["l",1,1,800000],["l",2,1,30000],["l",2,1,450000]];
-  const f = document.getElementById('recherche'), go = document.getElementById('r-go'), n = document.getElementById('r-n');
-  const tabs = [...f.querySelectorAll('.recherche__tx button')]; let tx = 't';
-  const v = id => +document.getElementById(id).value;
-  const maj = () => {
-    const ty = v('r-type'), vi = v('r-ville'), px = v('r-prix');
-    const k = B.filter(b => (tx === 't' || b[0] === tx) && (!ty || b[1] === ty) && (!vi || b[2] === vi) && (!px || b[3] <= px)).length;
-    go.href = 'biens.html#r-' + tx + '-' + ty + '-' + vi + '-' + px;
-    n.textContent = k === 0 ? 'Aucun bien d’exemple ne correspond pour l’instant' : k + (k > 1 ? ' biens correspondent' : ' bien correspond');
-  };
-  tabs.forEach(b => b.addEventListener('click', () => { tx = b.dataset.tx; tabs.forEach(o => o.setAttribute('aria-pressed', o === b ? 'true' : 'false')); maj(); }));
-  f.addEventListener('change', maj);
+  const f = document.getElementById('recherche'), go = document.getElementById('r-go'), sel = document.getElementById('r-cat');
+  const tabs = [...f.querySelectorAll('.recherche__tx button')];
+  const maj = () => { go.href = 'biens.html#' + sel.value; };
+  tabs.forEach(b => b.addEventListener('click', () => {
+    const tx = b.dataset.tx; tabs.forEach(o => o.setAttribute('aria-pressed', o === b ? 'true' : 'false'));
+    [...sel.options].forEach(o => { o.hidden = tx !== 't' && o.dataset.tx !== tx; });
+    if (sel.selectedOptions[0].hidden) sel.value = [...sel.options].find(o => !o.hidden).value;
+    maj();
+  }));
+  sel.addEventListener('change', maj);
   f.addEventListener('submit', e => e.preventDefault());
   maj();
 })();

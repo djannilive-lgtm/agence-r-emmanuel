@@ -45,7 +45,7 @@ const POLES = [
     facts: [['Plans 2D et 3D', `De 300${N}000 à 500${N}000${N}FCFA`], ['Construction', 'Villas et bâtiments'], ['Chantier', 'Suivi et coordination']],
     h2: 'De la première esquisse à la remise des clés', sub: 'Le prix des plans et des travaux varie selon le projet. Il est fixé après la visite.',
     rows: [['Conception de plans 2D et 3D', 'Plans, images de présentation, devis estimatif et cotes des aménagements.', `300${N}000 à 500${N}000${N}FCFA`], ['Construction de villas et bâtiments', 'Du gros œuvre à la finition.'], ['Suivi et coordination de chantiers', 'Un suivi des travaux et des corps de métier jusqu’à la livraison.'], ['Réhabilitation et rénovation', 'Remise en état et modernisation de constructions existantes.']] },
-  { slug: 'immobilier', nav: 'Immobilier', title: 'Immobilier', img: 'remise-cles.jpg', alt: 'Remise d’une clé de maison, suivie d’une poignée de main', ic: 'transactions',
+  { slug: 'immobilier', nav: 'Immobilier', title: 'Immobilier', img: 'real/a1.jpg', alt: 'Salon et salle à manger ouverts d’un appartement meublé', ic: 'transactions',
     h1: 'Vente, achat, location et gestion de biens',
     lead: `L’agence vend, achète et loue des biens, gère votre patrimoine immobilier et propose des séjours courts et des locations meublées.`,
     cta: ['Voir les biens', 'biens.html'],
@@ -59,7 +59,7 @@ const POLES = [
     facts: [['Intérieur', 'Architecture et décoration'], ['Cuisines', 'Conception et installation'], ['Sur mesure', 'Dressings et mobilier']],
     h2: 'L’excellence dans chaque détail', sub: 'Chaque aménagement est chiffré sur devis, après une visite des lieux.',
     rows: [['Architecture d’intérieur', 'Distribution et conception de vos espaces intérieurs.'], ['Aménagement d’espaces', 'Agencement des pièces, des bureaux et des commerces.'], ['Décoration intérieure', 'Choix des matières, des couleurs, de la lumière et du mobilier.'], ['Conception et installation de cuisines', 'Votre cuisine dessinée, fabriquée et posée.'], ['Dressing et mobilier sur mesure', 'Dressings, lits, rangements et meubles faits pour votre espace.']] },
-  { slug: 'procedures-foncieres', nav: 'Procédures', title: 'Procédures administratives et foncières', img: 'plan.jpg', alt: 'Plans d’architecte d’un logement posés sur une table', ic: 'devis',
+  { slug: 'procedures-foncieres', nav: 'Procédures', title: 'Procédures administratives et foncières', img: '', alt: '', ic: 'devis',
     h1: 'Permis de construire, ACD et sécurisation foncière',
     lead: `L’agence suit vos démarches administratives et foncières${N}: obtention du permis de construire, Arrêté de Concession Définitive (ACD), régularisation et sécurisation de vos biens.`,
     cta: ['Écrire sur WhatsApp', wa('Bonjour, je souhaite être accompagné pour une procédure foncière.')],
@@ -73,28 +73,14 @@ const SERVICES = POLES.map(p => ({ titre: p.title, ic: p.ic, lien: `${p.slug}.ht
 const CATS = [
   { id: 'sejours', img: 'real/cat-sejours.jpg', alt: 'Salon d’un appartement meublé : canapés orange, tables basses rondes et tapis', nom: 'Séjours courts', sous: 'Meublés à la nuit, façon Airbnb', ic: 'appartement' },
   { id: 'meubles', img: 'real/cat-meubles.jpg', alt: 'Table à manger dressée pour six dans un appartement meublé', nom: 'Appartements meublés', sous: 'Location au mois, prêts à vivre', ic: 'appartement' },
-  { id: 'appartements', img: 'immeuble.jpg', alt: 'Façade d’un immeuble résidentiel beige aux balcons arrondis', nom: 'Appartements à louer', sous: 'Logements vides, du studio au 4 pièces', ic: 'appartement' },
-  { id: 'maisons-louer', img: 'villa-blanche.jpg', alt: 'Villa blanche à étage avec piscine, derrière des cocotiers', nom: 'Maisons à louer', sous: 'Villas et duplex en location', ic: 'villa' },
-  { id: 'maisons-vendre', img: 'duplex-facade.jpg', alt: 'Maison contemporaine en bois et pierre, palmiers devant l’entrée', nom: 'Maisons en vente', sous: 'Villas et duplex à acheter', ic: 'duplex' },
-  { id: 'terrains', img: 'terrain-parcelles.jpg', alt: 'Vue aérienne de parcelles délimitées en bordure de ville', nom: 'Terrains en vente', sous: 'Parcelles à Abidjan et à l’intérieur', ic: 'terrain' },
+  { id: 'appartements', nom: 'Appartements à louer', sous: 'Logements vides, du studio au 4 pièces', ic: 'appartement' },
+  { id: 'maisons-louer', nom: 'Maisons à louer', sous: 'Villas et duplex en location', ic: 'villa' },
+  { id: 'maisons-vendre', nom: 'Maisons en vente', sous: 'Villas et duplex à acheter', ic: 'duplex' },
+  { id: 'terrains', nom: 'Terrains en vente', sous: 'Parcelles à Abidjan et à l’intérieur', ic: 'terrain' },
 ];
 
-const BIENS = [
-  { ref: 'REM-001', cat: 'maisons-vendre', type: 'Villa', ic: 'duplex', tx: 'Vente', ville: 'Abidjan', quartier: 'Cocody Angré', titre: 'Villa duplex 5 pièces', prix: 185000000, unite: '', ch: 4, surf: 320, meuble: false, statut: 'Disponible', equip: ['Jardin', 'Garage 2 voitures', 'Cuisine équipée', 'Dépendance'] },
-  { ref: 'REM-002', cat: 'meubles', type: 'Appartement', ic: 'appartement', tx: 'Location', ville: 'Abidjan', quartier: 'Cocody Riviera', titre: 'Appartement meublé 3 pièces', prix: 900000, unite: 'par mois', ch: 2, surf: 110, meuble: true, statut: 'Disponible', equip: ['Climatisation', 'Wifi', 'Parking', 'Gardien'] },
-  { ref: 'REM-003', cat: 'terrains', type: 'Terrain', ic: 'terrain', tx: 'Vente', ville: 'Bingerville', quartier: 'Bingerville', titre: 'Terrain de 500 m²', prix: 25000000, unite: '', ch: 0, surf: 500, meuble: false, statut: 'Disponible', equip: ['Lotissement approuvé', 'Accès par voie bitumée'] },
-  { ref: 'REM-004', cat: 'maisons-vendre', type: 'Villa', ic: 'villa', tx: 'Vente', ville: 'Grand-Bassam', quartier: 'Grand-Bassam', titre: 'Villa basse 4 pièces', prix: 95000000, unite: '', ch: 3, surf: 240, meuble: false, statut: 'Réservé', equip: ['Terrasse', 'Jardin', 'Garage'] },
-  { ref: 'REM-005', cat: 'appartements', type: 'Appartement', ic: 'appartement', tx: 'Location', ville: 'Abidjan', quartier: 'Marcory', titre: 'Appartement 2 pièces', prix: 250000, unite: 'par mois', ch: 1, surf: 55, meuble: false, statut: 'Disponible', equip: ['Balcon', 'Placards', 'Gardien'] },
-  { ref: 'REM-006', cat: 'sejours', type: 'Appartement', ic: 'appartement', tx: 'Location', ville: 'Dakar', quartier: 'Dakar', titre: 'Appartement meublé 2 pièces', prix: 45000, unite: 'par nuit', ch: 1, surf: 60, meuble: true, statut: 'Disponible', equip: ['Climatisation', 'Wifi', 'Cuisine équipée'] },
-  { ref: 'REM-007', cat: 'sejours', type: 'Appartement', ic: 'appartement', tx: 'Location', ville: 'Praia', quartier: 'Praia', titre: 'Appartement meublé 3 pièces', prix: 40000, unite: 'par nuit', ch: 2, surf: 85, meuble: true, statut: 'Disponible', equip: ['Wifi', 'Terrasse', 'Cuisine équipée'] },
-  { ref: 'REM-008', cat: 'maisons-louer', type: 'Duplex', ic: 'duplex', tx: 'Location', ville: 'Abidjan', quartier: 'Cocody Angré', titre: 'Duplex 6 pièces', prix: 1200000, unite: 'par mois', ch: 5, surf: 380, meuble: false, statut: 'Loué', equip: ['Jardin', 'Garage', 'Dépendance', 'Groupe électrogène'] },
-  { ref: 'REM-009', cat: 'terrains', type: 'Terrain', ic: 'terrain', tx: 'Vente', ville: 'Yamoussoukro', quartier: 'Yamoussoukro', titre: 'Terrain de 1 000 m²', prix: 12000000, unite: '', ch: 0, surf: 1000, meuble: false, statut: 'Disponible', equip: ['Lotissement approuvé'] },
-  { ref: 'REM-010', cat: 'maisons-louer', type: 'Villa', ic: 'villa', tx: 'Location', ville: 'Abidjan', quartier: 'Cocody Riviera', titre: 'Villa 4 pièces', prix: 800000, unite: 'par mois', ch: 3, surf: 220, meuble: false, statut: 'Disponible', equip: ['Jardin', 'Garage', 'Gardien'] },
-  { ref: 'REM-011', cat: 'sejours', type: 'Appartement', ic: 'appartement', tx: 'Location', ville: 'Abidjan', quartier: 'Cocody Angré', titre: 'Studio meublé', prix: 30000, unite: 'par nuit', ch: 1, surf: 35, meuble: true, statut: 'Disponible', equip: ['Climatisation', 'Wifi', 'Cuisine équipée', 'Parking'] },
-  { ref: 'REM-012', cat: 'meubles', type: 'Appartement', ic: 'appartement', tx: 'Location', ville: 'Abidjan', quartier: 'Marcory', titre: 'Appartement meublé 2 pièces', prix: 450000, unite: 'par mois', ch: 1, surf: 60, meuble: true, statut: 'Disponible', equip: ['Climatisation', 'Wifi', 'Gardien'] },
-];
-const PHOTOS = { 'REM-001': 'duplex-facade.jpg', 'REM-002': 'salon-meuble.jpg', 'REM-003': 'terrain-parcelles.jpg', 'REM-004': 'villa-jardin.jpg', 'REM-005': 'immeuble-soir.jpg', 'REM-006': 'salon.jpg', 'REM-007': 'chambre-coloree.jpg', 'REM-008': 'villa-blanche.jpg', 'REM-009': 'terrain-parcelles.jpg', 'REM-010': 'salon-jardin.jpg', 'REM-011': 'studio-meuble.jpg', 'REM-012': 'cuisine-blanche.jpg' };
-BIENS.forEach(b => { b.photo = PHOTOS[b.ref]; });
+const BIENS = []; // les biens réels de l’agence seront ajoutés ici
+const catVis = (c, cls) => c.img ? `<img class="${cls}" src="assets/img/${c.img}" alt="${c.alt || ''}" loading="lazy">` : `<span class="${cls} cat__ic" aria-hidden="true">${icon(c.ic, 'cat__icw')}</span>`;
 const TYPES = [...new Set(BIENS.map(b => b.type))];
 const VILLES = [...new Set(BIENS.map(b => b.ville))];
 const PRIX = [50000, 300000, 1000000, 30000000, 100000000, 200000000];
@@ -179,7 +165,7 @@ const nav = cur => `
         <a class="nav__link" href="biens.html"${cur === 'biens' ? ' aria-current="page"' : ''}>Biens immobiliers <svg class="chev" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5l3 3 3-3" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
         <div class="nav__menu nav__menu--biens">
           <div class="wrap mega mega--biens">
-            ${CATS.map(c => `<a class="mega__cat" href="biens.html#${c.id}"><img class="mega__vig" src="assets/img/${c.img}" alt="" loading="lazy"><span><strong>${c.nom}</strong><small>${c.sous}</small></span></a>`).join('')}
+            ${CATS.map(c => `<a class="mega__cat" href="biens.html#${c.id}">${catVis(c, 'mega__vig')}<span><strong>${c.nom}</strong><small>${c.sous}</small></span></a>`).join('')}
             <a class="mega__tous" href="biens.html">Voir tous les biens</a>
           </div>
         </div>
@@ -317,11 +303,8 @@ page('index.html', {
           <button type="button" data-tx="v" aria-pressed="false">Acheter</button>
           <button type="button" data-tx="l" aria-pressed="false">Louer</button>
         </div>
-        <div class="field"><label for="r-type">Type de bien</label><select id="r-type">${['Tous les types', ...TYPES].map((t, i) => `<option value="${i}">${t}</option>`).join('')}</select></div>
-        <div class="field"><label for="r-ville">Ville</label><select id="r-ville">${['Toutes les villes', ...VILLES].map((t, i) => `<option value="${i}">${t}</option>`).join('')}</select></div>
-        <div class="field"><label for="r-prix">Budget maximum</label><select id="r-prix">${[[0, 'Sans limite'], ...PRIX.map(v => [v, fcfa(v)])].map(([v, t]) => `<option value="${v}">${t}</option>`).join('')}</select></div>
-        <a class="btn btn--primary recherche__go" id="r-go" href="biens.html">Rechercher${arrow}</a>
-        <p class="recherche__n" id="r-n" role="status">${BIENS.length} biens d’exemple au catalogue</p>
+        <div class="field"><label for="r-cat">Catégorie</label><select id="r-cat">${CATS.map(c => `<option value="${c.id}" data-tx="${['maisons-vendre', 'terrains'].includes(c.id) ? 'v' : 'l'}">${c.nom}</option>`).join('')}</select></div>
+        <a class="btn btn--primary recherche__go" id="r-go" href="biens.html#${CATS[0].id}">Voir les biens${arrow}</a>
       </form>
     </div>
   </section>
@@ -331,17 +314,10 @@ page('index.html', {
       <div class="tete tete--large">
         <p class="eyebrow">Nos biens</p>
         <h2 id="biens-h">Trouvez le bien qu’il vous faut</h2>
-        <p>Choisissez une catégorie pour voir les biens correspondants. Les fiches et leurs photos sont des exemples.</p>
+        <p>Choisissez une catégorie pour voir les biens disponibles, ou écrivez à l’agence pour connaître les disponibilités.</p>
       </div>
       <div class="cats">
-        ${CATS.map(c => `<a class="cat" href="biens.html#${c.id}"><span class="cat__img"><img src="assets/img/${c.img}" alt="${c.alt}" loading="lazy"><em>${BIENS.filter(b => b.cat === c.id).length} ${BIENS.filter(b => b.cat === c.id).length > 1 ? 'biens' : 'bien'}</em></span><span class="cat__txt"><strong>${c.nom}</strong><small>${c.sous}</small></span></a>`).join('\n        ')}
-      </div>
-      <div class="section-head--split biens__une">
-        <div><h3>À la une</h3></div>
-        <a class="link" href="biens.html">Voir tous les biens</a>
-      </div>
-      <div class="trio">
-        ${[BIENS[0], BIENS[10], BIENS[2]].map(b => bienCard(b, '')).join('\n        ')}
+        ${CATS.map(c => `<a class="cat" href="biens.html#${c.id}"><span class="cat__img">${catVis(c, '')}</span><span class="cat__txt"><strong>${c.nom}</strong><small>${c.sous}</small></span></a>`).join('\n        ')}
       </div>
     </div>
   </section>
@@ -440,18 +416,16 @@ page('index.html', {
 </main>
 <script>
 (() => {
-  const B = ${JSON.stringify(BIENS.map(b => [b.tx === 'Vente' ? 'v' : 'l', TYPES.indexOf(b.type) + 1, VILLES.indexOf(b.ville) + 1, b.prix]))};
-  const f = document.getElementById('recherche'), go = document.getElementById('r-go'), n = document.getElementById('r-n');
-  const tabs = [...f.querySelectorAll('.recherche__tx button')]; let tx = 't';
-  const v = id => +document.getElementById(id).value;
-  const maj = () => {
-    const ty = v('r-type'), vi = v('r-ville'), px = v('r-prix');
-    const k = B.filter(b => (tx === 't' || b[0] === tx) && (!ty || b[1] === ty) && (!vi || b[2] === vi) && (!px || b[3] <= px)).length;
-    go.href = 'biens.html#r-' + tx + '-' + ty + '-' + vi + '-' + px;
-    n.textContent = k === 0 ? 'Aucun bien d’exemple ne correspond pour l’instant' : k + (k > 1 ? ' biens correspondent' : ' bien correspond');
-  };
-  tabs.forEach(b => b.addEventListener('click', () => { tx = b.dataset.tx; tabs.forEach(o => o.setAttribute('aria-pressed', o === b ? 'true' : 'false')); maj(); }));
-  f.addEventListener('change', maj);
+  const f = document.getElementById('recherche'), go = document.getElementById('r-go'), sel = document.getElementById('r-cat');
+  const tabs = [...f.querySelectorAll('.recherche__tx button')];
+  const maj = () => { go.href = 'biens.html#' + sel.value; };
+  tabs.forEach(b => b.addEventListener('click', () => {
+    const tx = b.dataset.tx; tabs.forEach(o => o.setAttribute('aria-pressed', o === b ? 'true' : 'false'));
+    [...sel.options].forEach(o => { o.hidden = tx !== 't' && o.dataset.tx !== tx; });
+    if (sel.selectedOptions[0].hidden) sel.value = [...sel.options].find(o => !o.hidden).value;
+    maj();
+  }));
+  sel.addEventListener('change', maj);
   f.addEventListener('submit', e => e.preventDefault());
   maj();
 })();
@@ -506,71 +480,44 @@ const uniq = k => [...new Set(BIENS.map(b => b[k]))];
 const sel = (id, label, opts) => `<div class="field"><label for="${id}">${label}</label><select id="${id}" name="${id}">${opts.map(([v, t]) => `<option value="${v}">${t}</option>`).join('')}</select></div>`;
 page('biens.html', {
   title: `Biens à vendre et à louer : ${NAME}, Abidjan`,
-  desc: `Villas, duplex, appartements et terrains à vendre ou à louer à Abidjan, en Côte d’Ivoire, à Dakar et au Cap-Vert, avec l’Agence R-Emmanuel.`,
+  desc: `Séjours courts, appartements meublés, logements et maisons à louer, maisons et terrains en vente avec l’Agence R-Emmanuel, à Abidjan.`,
 }, 'biens', `
 <main id="top">
   <section class="bande page-top" id="catalogue" aria-labelledby="hero-h">
     <div class="wrap">
       <div class="section-head">
         <h1 id="hero-h" class="h1-page">Biens à vendre et à louer</h1>
-        <p>Villas, duplex, appartements et terrains à Abidjan, à l’intérieur du pays, à Dakar et au Cap-Vert. <strong>Les ${BIENS.length} fiches ci-dessous sont des exemples</strong>, en attendant les biens de l’agence.</p>
+        <p>Séjours courts, appartements meublés, appartements et maisons à louer, maisons et terrains en vente.</p>
       </div>
       <div class="onglets" id="onglets" role="group" aria-label="Catégories de biens">
-        <button type="button" class="onglet" data-cat="" aria-pressed="true">Tous les biens</button>
-        ${CATS.map(c => `<button type="button" class="onglet" data-cat="${c.id}" aria-pressed="false">${c.nom}</button>`).join('')}
+        ${CATS.map((c, i) => `<button type="button" class="onglet" data-cat="${c.id}" aria-pressed="${i ? 'false' : 'true'}">${c.nom}</button>`).join('')}
       </div>
-      <form class="filtres" id="filtres" aria-label="Filtrer les biens">
-        ${sel('f-tx', 'Transaction', [['', 'Vente et location'], ['Vente', 'Vente'], ['Location', 'Location']])}
-        ${sel('f-type', 'Type de bien', [['', 'Tous les types'], ...uniq('type').map(t => [t, t])])}
-        ${sel('f-ville', 'Ville', [['', 'Toutes les villes'], ...uniq('ville').map(t => [t, t])])}
-        ${sel('f-ch', 'Chambres', [['', 'Indifférent'], ['1', '1 et plus'], ['2', '2 et plus'], ['3', '3 et plus'], ['4', '4 et plus']])}
-        ${sel('f-meuble', 'Meublé', [['', 'Indifférent'], ['oui', 'Meublé'], ['non', 'Non meublé']])}
-        ${sel('f-prix', 'Budget maximum', [['', 'Sans limite'], ['50000', fcfa(50000)], ['300000', fcfa(300000)], ['1000000', fcfa(1000000)], ['30000000', fcfa(30000000)], ['100000000', fcfa(100000000)], ['200000000', fcfa(200000000)]])}
-      </form>
-      <p class="filtres__etat" id="etat" role="status">${BIENS.length} biens affichés</p>
-      <div class="grid biens" id="liste">
-        ${BIENS.map(b => bienCard(b)).join('\n        ')}
+      <div class="biens-vide" id="vide">
+        <span class="biens-vide__ic" id="vide-ic">${icon(CATS[0].ic, 'cat__icw')}</span>
+        <h2 id="vide-h">${CATS[0].nom}</h2>
+        <p>Les biens de cette catégorie seront bientôt présentés ici. En attendant, écrivez à l’agence${N}: elle vous dit ce qui est disponible.</p>
+        <div class="btn-row"><a class="btn btn--primary" id="vide-wa" href="${wa('Bonjour, je cherche un bien : ' + CATS[0].nom.toLowerCase() + '. Qu’avez-vous de disponible ?')}">Demander sur WhatsApp${arrow}</a><a class="btn btn--secondary" href="${TEL_HREF}">Appeler l’agence</a></div>
       </div>
-      <p class="filtres__vide" id="vide" hidden>Aucun bien ne correspond à ces critères. <button class="link" type="button" id="raz">Effacer les filtres</button></p>
     </div>
   </section>
 </main>
 <script>
 (() => {
-  const f = document.getElementById('filtres'), cards = [...document.querySelectorAll('#liste .bien')];
-  const etat = document.getElementById('etat'), vide = document.getElementById('vide');
-  const v = id => document.getElementById(id).value;
-  const onglets = [...document.querySelectorAll('.onglet')]; let cat = '';
-  const setCat = c => { cat = onglets.some(o => o.dataset.cat === c) ? c : ''; onglets.forEach(o => o.setAttribute('aria-pressed', o.dataset.cat === cat ? 'true' : 'false')); run(); };
-  const run = () => {
-    let n = 0;
-    for (const c of cards) {
-      const d = c.dataset;
-      const ok = (!cat || d.cat === cat) && (!v('f-tx') || d.tx === v('f-tx')) && (!v('f-type') || d.type === v('f-type')) && (!v('f-ville') || d.ville === v('f-ville'))
-        && (!v('f-ch') || +d.ch >= +v('f-ch')) && (!v('f-meuble') || d.meuble === v('f-meuble')) && (!v('f-prix') || +d.prix <= +v('f-prix'));
-      c.hidden = !ok; if (ok) n++;
-    }
-    etat.textContent = n + (n > 1 ? ' biens affichés' : ' bien affiché');
-    vide.hidden = n > 0;
+  const C = ${JSON.stringify(Object.fromEntries(CATS.map(c => [c.id, [c.nom, IC[c.ic]]])))};
+  const onglets = [...document.querySelectorAll('.onglet')];
+  const setCat = c => {
+    if (!C[c]) c = onglets[0].dataset.cat;
+    onglets.forEach(o => o.setAttribute('aria-pressed', o.dataset.cat === c ? 'true' : 'false'));
+    document.getElementById('vide-h').textContent = C[c][0];
+    document.querySelector('#vide-ic svg').innerHTML = C[c][1];
+    document.getElementById('vide-wa').href = '${WA}?text=' + encodeURIComponent('Bonjour, je cherche un bien : ' + C[c][0].toLowerCase() + '. Qu’avez-vous de disponible ?');
   };
-  f.addEventListener('change', run);
-  f.addEventListener('submit', e => e.preventDefault());
-  document.getElementById('raz').addEventListener('click', () => { f.reset(); setCat(''); });
-  onglets.forEach(o => o.addEventListener('click', () => setCat(o.dataset.cat)));
-  const TYPES = ${JSON.stringify(TYPES)}, VILLES = ${JSON.stringify(VILLES)};
-  const fromHash = () => {
-    const h = location.hash.slice(1), r = h.match(/^r-([tvl])-(\\d+)-(\\d+)-(\\d+)$/);
-    if (!r) return setCat(h);
-    document.getElementById('f-tx').value = r[1] === 'v' ? 'Vente' : r[1] === 'l' ? 'Location' : '';
-    document.getElementById('f-type').value = TYPES[+r[2] - 1] || '';
-    document.getElementById('f-ville').value = VILLES[+r[3] - 1] || '';
-    const px = document.getElementById('f-prix'); px.value = [...px.options].some(o => o.value === r[4]) ? r[4] : '';
-    setCat('');
-  };
+  onglets.forEach(o => o.addEventListener('click', () => { history.replaceState(null, '', '#' + o.dataset.cat); setCat(o.dataset.cat); }));
+  const fromHash = () => setCat(location.hash.slice(1));
   addEventListener('hashchange', fromHash); fromHash();
 })();
 </script>
-`, { h2: 'Un bien vous intéresse', line: 'Donnez sa référence à l’agence. La visite se fait sur rendez-vous.' });
+`, { h2: 'Un bien vous intéresse', line: 'Écrivez à l’agence. La visite se fait sur rendez-vous.' });
 
 /* ------------------------------------------------------------------ fiches */
 for (const b of BIENS) {

@@ -6,4 +6,4 @@ Site vitrine statique de l'Agence R-Emmanuel SARL (Cocody Angré, Abidjan).
 - `src/build.mjs` : le générateur des pages (`node src/build.mjs`), avec les textes, services, catégories et biens.
 
 Le site est masqué des moteurs de recherche (balise `noindex` et `robots.txt`) tant qu'il est en présentation.
-Les biens et leurs prix sont des exemples à remplacer par les vrais biens de l'agence.
+Les biens réels de l’agence sont à ajouter dans `src/build.mjs` (tableau BIENS), avec ses propres photos.
