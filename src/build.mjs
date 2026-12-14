@@ -14,7 +14,7 @@ const TEL = '+225 01 51 70 93 25';
 const TEL_HREF = 'tel:+2250151709325';
 const WA = 'https://wa.me/2250151709325';
 const MAIL = 'remmanuelagence@gmail.com';
-const PHONES = ['+225 01 51 70 93 25', '+225 01 70 89 45 25', '+225 01 52 56 90 57', '+225 01 41 62 00 00', '+225 05 95 27 51 73'];
+const PHONES = ['+225 01 51 70 93 25', '+225 07 12 58 42 04', '+225 01 70 89 45 25', '+225 01 52 56 90 57', '+225 01 41 62 00 00', '+225 05 95 27 51 73'];
 const fcfa = n => n.toLocaleString('fr-FR').replace(/[   ]/g, N) + N + 'FCFA';
 const wa = text => WA + '?text=' + encodeURIComponent(text);
 const esc = s => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/"/g, '&quot;');
@@ -40,11 +40,11 @@ const icon = (k, cls = 'ic') => `<span class="${cls}" aria-hidden="true"><svg vi
 const POLES = [
   { slug: 'architecture', nav: 'Architecture', title: 'Architecture et construction', img: 'grue.jpg', alt: 'Grue de chantier au-dessus d’un immeuble en béton en construction', ic: 'architecture',
     h1: 'Plans, construction et suivi de chantier',
-    lead: `L’agence conçoit vos plans en 2D et en 3D à partir de 200${N}000${N}FCFA, construit villas et bâtiments, coordonne le chantier et réhabilite les constructions existantes.`,
+    lead: `L’agence conçoit vos plans en 2D et en 3D de 300${N}000 à 500${N}000${N}FCFA, construit villas et bâtiments, coordonne le chantier et réhabilite les constructions existantes.`,
     cta: ['Demander un devis', 'visite-devis.html'],
-    facts: [['Plans 2D et 3D', `À partir de 200${N}000${N}FCFA`], ['Construction', 'Villas et bâtiments'], ['Chantier', 'Suivi et coordination']],
+    facts: [['Plans 2D et 3D', `De 300${N}000 à 500${N}000${N}FCFA`], ['Construction', 'Villas et bâtiments'], ['Chantier', 'Suivi et coordination']],
     h2: 'De la première esquisse à la remise des clés', sub: 'Le prix des plans et des travaux varie selon le projet. Il est fixé après la visite.',
-    rows: [['Conception de plans 2D et 3D', 'Les plans de votre projet, en deux et trois dimensions.', `Dès 200${N}000${N}FCFA`], ['Construction de villas et bâtiments', 'Du gros œuvre à la finition.'], ['Suivi et coordination de chantiers', 'Un suivi des travaux et des corps de métier jusqu’à la livraison.'], ['Réhabilitation et rénovation', 'Remise en état et modernisation de constructions existantes.']] },
+    rows: [['Conception de plans 2D et 3D', 'Plans, images de présentation, devis estimatif et cotes des aménagements.', `300${N}000 à 500${N}000${N}FCFA`], ['Construction de villas et bâtiments', 'Du gros œuvre à la finition.'], ['Suivi et coordination de chantiers', 'Un suivi des travaux et des corps de métier jusqu’à la livraison.'], ['Réhabilitation et rénovation', 'Remise en état et modernisation de constructions existantes.']] },
   { slug: 'immobilier', nav: 'Immobilier', title: 'Immobilier', img: 'remise-cles.jpg', alt: 'Remise d’une clé de maison, suivie d’une poignée de main', ic: 'transactions',
     h1: 'Vente, achat, location et gestion de biens',
     lead: `L’agence vend, achète et loue des biens, gère votre patrimoine immobilier et propose des séjours courts et des locations meublées.`,
@@ -161,6 +161,8 @@ const nav = cur => `
     <a class="skip-link" href="#top">Aller au contenu</a>
     <a class="nav__logo" href="index.html"><img class="logo" src="assets/logo.png" width="888" height="361" alt="Agence R-Emmanuel SARL"></a>
     <nav class="nav__links" aria-label="Navigation principale">
+      <div class="nav__item"><a class="nav__link" href="index.html"${cur === 'accueil' ? ' aria-current="page"' : ''}>Accueil</a></div>
+      <div class="nav__item"><a class="nav__link" href="agence.html"${cur === 'agence' ? ' aria-current="page"' : ''}>À propos</a></div>
       <div class="nav__item">
         <a class="nav__link" href="index.html#services"${cur === 'services' ? ' aria-current="page"' : ''}>Nos services <svg class="chev" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5l3 3 3-3" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
         <div class="nav__menu nav__menu--services">
@@ -172,8 +174,9 @@ const nav = cur => `
           </div>
         </div>
       </div>
+      <div class="nav__item"><a class="nav__link" href="realisations.html"${cur === 'realisations' ? ' aria-current="page"' : ''}>Réalisations</a></div>
       <div class="nav__item">
-        <a class="nav__link" href="biens.html"${cur === 'biens' ? ' aria-current="page"' : ''}>Nos biens <svg class="chev" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5l3 3 3-3" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        <a class="nav__link" href="biens.html"${cur === 'biens' ? ' aria-current="page"' : ''}>Biens immobiliers <svg class="chev" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5l3 3 3-3" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
         <div class="nav__menu nav__menu--biens">
           <div class="wrap mega mega--biens">
             ${CATS.map(c => `<a class="mega__cat" href="biens.html#${c.id}"><img class="mega__vig" src="assets/img/${c.img}" alt="" loading="lazy"><span><strong>${c.nom}</strong><small>${c.sous}</small></span></a>`).join('')}
@@ -181,13 +184,11 @@ const nav = cur => `
           </div>
         </div>
       </div>
-      <div class="nav__item"><a class="nav__link" href="realisations.html"${cur === 'realisations' ? ' aria-current="page"' : ''}>Réalisations</a></div>
-      <div class="nav__item"><a class="nav__link" href="agence.html"${cur === 'agence' ? ' aria-current="page"' : ''}>Agence</a></div>
-      <div class="nav__item"><a class="nav__link" href="contact.html"${cur === 'contact' ? ' aria-current="page"' : ''}>Contact</a></div>
+      <div class="nav__item"><a class="nav__link" href="chantiers-en-cours.html"${cur === 'chantiers' ? ' aria-current="page"' : ''}>Chantiers en cours</a></div>
+      <div class="nav__item"><a class="nav__link" href="cuisines-dressings.html"${cur === 'cuisines' ? ' aria-current="page"' : ''}>Cuisines &amp; dressings</a></div>
     </nav>
     <div class="nav__actions">
-      <a class="nav__tel" href="${TEL_HREF}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4h3l1.5 4-2 1.5a11 11 0 0 0 6 6l1.5-2 4 1.5v3a2 2 0 0 1-2 2A16 16 0 0 1 4 6a2 2 0 0 1 2-2z"/></svg>${TEL}</a>
-      <a class="btn btn--primary" href="visite-devis.html">${MAIN}</a>
+      <a class="btn btn--primary" href="contact.html"${cur === 'contact' ? ' aria-current="page"' : ''}>Contact / Devis</a>
     </div>
     <button class="nav__toggle" type="button" aria-expanded="false" aria-label="Menu">
       <svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M2 5h14M2 13h14" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
@@ -196,7 +197,7 @@ const nav = cur => `
 </header>
 `;
 
-const footer = ({ h2 = 'Parlons de votre projet', line = `La visite coûte 50${N}000${N}FCFA dans le Grand Abidjan. Elle est déduite du coût global dès l’octroi du marché.` } = {}) => `
+const footer = ({ h2 = 'Parlons de votre projet', line = `La visite coûte 70${N}000${N}FCFA à Cocody et 100${N}000${N}FCFA à Abidjan. Elle est comptée comme une avance sur les travaux si le chantier est confié à l’agence.` } = {}) => `
 <footer class="pied" id="contact" aria-labelledby="close-h">
   <div class="wrap pied__grid">
     <div class="pied__cta">
@@ -206,7 +207,7 @@ const footer = ({ h2 = 'Parlons de votre projet', line = `La visite coûte 50${N
     </div>
     <ul class="pied__contact">
       <li><span class="pic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 6.5h16v11H4z"/><path d="m4 7 8 6 8-6"/></svg></span><a href="mailto:${MAIL}">${MAIL}</a></li>
-      <li><span class="pic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M6 4h3l1.5 4-2 1.5a11 11 0 0 0 6 6l1.500-2 4 1.500v3a2 2 0 0 1-2 2A16 16 0 0 1 4 6a2 2 0 0 1 2-2z"/></svg></span><span><a href="${TEL_HREF}">${TEL}</a><br><a href="tel:+2250170894525">+225 01 70 89 45 25</a><br><a href="tel:+2250152569057">+225 01 52 56 90 57</a></span></li>
+      <li><span class="pic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M6 4h3l1.5 4-2 1.5a11 11 0 0 0 6 6l1.500-2 4 1.500v3a2 2 0 0 1-2 2A16 16 0 0 1 4 6a2 2 0 0 1 2-2z"/></svg></span><span><a href="${TEL_HREF}">${TEL}</a><br><a href="tel:+2250712584204">+225 07 12 58 42 04</a><br><a href="tel:+2250170894525">+225 01 70 89 45 25</a><br><a href="tel:+2250152569057">+225 01 52 56 90 57</a></span></li>
       <li><span class="pic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 21s7-6.200 7-11.500a7 7 0 0 0-14 0C5 14.800 12 21 12 21z"/><circle cx="12" cy="9.500" r="2.500"/></svg></span><span>Cocody Angré, Abidjan<br>Côte d’Ivoire</span></li>
       <li><span class="pic" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.500"/><path d="M13 20.500v-7h2.500l.5-3H13V9c0-1 .500-1.500 1.500-1.500H16V5h-2.200C11.800 5 10.500 6.300 10.500 8.500v2H8.500v3h2v7"/></svg></span><span>Facebook : Agence R-Emmanuel Immobilier</span></li>
     </ul>
@@ -260,7 +261,7 @@ const heroStatement = ({ h1, lead, btns, facts, img, alt = '', eyebrow = 'Agence
 page('index.html', {
   title: `${NAME} : agence immobilière à Cocody Angré, Abidjan`,
   desc: `Architecture et construction, immobilier, aménagement et décoration, procédures foncières : l’Agence R-Emmanuel SARL, un partenaire unique pour vos projets immobiliers à Abidjan.`,
-}, '', `
+}, 'accueil', `
 <div class="ecran" id="ecran" role="dialog" aria-modal="true" aria-labelledby="ecran-h">
   <img class="ecran__fond" src="assets/img/accueil-mobile.jpg" alt="" aria-hidden="true">
   <div class="ecran__haut">
@@ -362,12 +363,12 @@ page('index.html', {
       </div>
       <dl class="stats">
         <div>${icon('nettoyage', 'sic')}<p class="stats__label">Services</p><dt>4 pôles</dt><dd>De la recherche foncière à la gestion du patrimoine</dd></div>
-        <div>${icon('devis', 'sic')}<p class="stats__label">Visite et devis</p><dt>50${N}000 <small>FCFA</small></dt><dd>Dans le Grand Abidjan, déduits du marché</dd></div>
-        <div>${icon('architecture', 'sic')}<p class="stats__label">Plans 2D et 3D</p><dt><small>dès</small> 200${N}000 <small>FCFA</small></dt><dd>Le tarif varie selon le projet</dd></div>
+        <div>${icon('devis', 'sic')}<p class="stats__label">Visite et devis</p><dt><small>dès</small> 70${N}000 <small>FCFA</small></dt><dd>À Cocody, une avance sur les travaux</dd></div>
+        <div>${icon('architecture', 'sic')}<p class="stats__label">Plans 2D et 3D</p><dt><small>dès</small> 300${N}000 <small>FCFA</small></dt><dd>Plans, images et devis estimatif</dd></div>
         <div>${icon('villa', 'sic')}<p class="stats__label">Présence</p><dt>3 pays</dt><dd>Côte d’Ivoire, Sénégal, Cap-Vert</dd></div>
       </dl>
       <ul class="engagements">
-        <li><strong>Des prix annoncés avant la visite</strong><span>50${N}000${N}FCFA dans le Grand Abidjan, 100${N}000${N}FCFA ailleurs, déduits du coût global si vous confiez le marché.</span></li>
+        <li><strong>Des prix annoncés avant la visite</strong><span>De 70${N}000${N}FCFA à Cocody à 150${N}000${N}FCFA dans le Grand Abidjan, comptés comme une avance sur les travaux si vous confiez le chantier.</span></li>
         <li><strong>Un seul interlocuteur</strong><span>Foncier, plans, chantier, décoration, vente et gestion sont suivis par la même agence.</span></li>
         <li><strong>Des visites accompagnées</strong><span>Chaque bien se visite sur rendez-vous, avec un membre de l’agence.</span></li>
         <li><strong>Une équipe sur le terrain</strong><span>L’agence est présente sur ses chantiers, du gros œuvre à la finition.</span></li>
@@ -390,7 +391,8 @@ page('index.html', {
         </article>`).join('\n        ')}
         <article class="service service--devis">
           <header>${icon('devis')}<h3>Visite et devis</h3></header>
-          <ul><li>50${N}000${N}FCFA dans le Grand Abidjan</li><li>100${N}000${N}FCFA hors d’Abidjan</li><li>Déduits du coût global du marché</li></ul>
+          <ul><li>70${N}000${N}FCFA à Cocody, 100${N}000${N}FCFA à Abidjan</li><li>150${N}000${N}FCFA dans le Grand Abidjan</li><li>Une avance sur les travaux si le chantier est confié à l’agence</li></ul>
+          <a class="link" href="visite-devis.html#grille">Voir la grille tarifaire</a>
           <a class="btn btn--primary" href="visite-devis.html">${MAIN}${arrow}</a>
         </article>
       </div>
@@ -419,13 +421,13 @@ page('index.html', {
       <div class="tete">
         <p class="eyebrow">Visite et devis</p>
         <h2 id="tarifs-h">Du premier appel à la remise des clés</h2>
-        <p>La visite est déduite du coût global dès l’octroi du marché.</p>
+        <p>La visite est comptée comme une avance sur les travaux si le chantier est confié à l’agence.</p>
         <a class="btn btn--secondary" href="visite-devis.html">${MAIN}${arrow}</a>
       </div>
       <ol class="parcours">
         <li><span class="num">01</span><h3>Demande</h3><p>Vous décrivez le besoin, le lieu, le budget et la date souhaitée.</p></li>
-        <li><span class="num">02</span><h3>Visite</h3><p>50${N}000${N}FCFA dans le Grand Abidjan, 100${N}000${N}FCFA hors d’Abidjan.</p></li>
-        <li><span class="num">03</span><h3>Devis</h3><p>Un devis chiffré. Les plans 2D et 3D démarrent à 200${N}000${N}FCFA.</p></li>
+        <li><span class="num">02</span><h3>Visite</h3><p>De 70${N}000${N}FCFA à Cocody à 150${N}000${N}FCFA dans le Grand Abidjan.</p></li>
+        <li><span class="num">03</span><h3>Devis</h3><p>Un devis détaillé avant tout engagement. Plans 2D et 3D${N}: 300${N}000 à 500${N}000${N}FCFA.</p></li>
         <li><span class="num">04</span><h3>Chantier</h3><p>Le suivi va du gros œuvre à la finition.</p></li>
       </ol>
     </div>
@@ -621,7 +623,7 @@ for (const b of BIENS) {
 /* ------------------------------------------------------------------ visite et devis */
 page('visite-devis.html', {
   title: `Visite et devis : ${NAME}, Abidjan`,
-  desc: `Demandez une visite et un devis à l’Agence R-Emmanuel : 50 000 FCFA dans le Grand Abidjan, 100 000 FCFA hors d’Abidjan, déduits du coût global.`,
+  desc: `Demandez une visite et un devis à l’Agence R-Emmanuel : 70 000 FCFA à Cocody, 100 000 FCFA à Abidjan, 150 000 FCFA dans le Grand Abidjan. Grille tarifaire complète.`,
 }, '', `
 <main id="top">
   <section class="bande page-top" id="demande" aria-labelledby="hero-h">
@@ -631,11 +633,12 @@ page('visite-devis.html', {
           <h1 id="hero-h" class="h1-page">Demander une visite et un devis</h1>
           <p class="t-lead">Trois étapes, deux minutes. Votre demande part ensuite sur WhatsApp ou par e-mail, depuis votre téléphone.</p>
           <ul class="rows">
-            <li><span class="rows__name">Grand Abidjan</span><span class="rows__value">50${N}000${N}FCFA</span></li>
-            <li><span class="rows__name">Hors d’Abidjan</span><span class="rows__value">100${N}000${N}FCFA</span></li>
-            <li><span class="rows__name">Plans 2D et 3D</span><span class="rows__value">À partir de 200${N}000${N}FCFA</span></li>
+            <li><span class="rows__name">Commune de Cocody</span><span class="rows__value">70${N}000${N}FCFA</span></li>
+            <li><span class="rows__name">Abidjan</span><span class="rows__value">100${N}000${N}FCFA</span></li>
+            <li><span class="rows__name">Grand Abidjan</span><span class="rows__value">150${N}000${N}FCFA</span></li>
+            <li><span class="rows__name">Intérieur du pays</span><span class="rows__value">200${N}000 à 400${N}000${N}FCFA</span></li>
           </ul>
-          <p>La visite et le devis sont déduits du coût global dès l’octroi du marché.</p>
+          <p>Les frais de déplacement et de visite comptent comme une avance sur les travaux si le chantier est confié à l’agence. <a class="link" href="#grille">Voir la grille tarifaire complète</a></p>
         </div>
         <form class="devis span-6 start-7" id="devis" novalidate>
           <ol class="devis__pas" aria-label="Étapes de la demande">
@@ -658,8 +661,10 @@ page('visite-devis.html', {
             <div class="field"><label for="d-zone">Zone</label>
               <select id="d-zone" name="zone" required aria-describedby="d-zone-err">
                 <option value="">Choisir une zone</option>
-                <option value="Grand Abidjan">Grand Abidjan (visite à 50${N}000${N}FCFA)</option>
-                <option value="Hors d’Abidjan">Hors d’Abidjan (visite à 100${N}000${N}FCFA)</option>
+                <option value="Commune de Cocody">Commune de Cocody (visite à 70${N}000${N}FCFA)</option>
+                <option value="Abidjan">Abidjan (visite à 100${N}000${N}FCFA)</option>
+                <option value="Grand Abidjan">Grand Abidjan (visite à 150${N}000${N}FCFA)</option>
+                <option value="Intérieur du pays">Intérieur du pays (visite de 200${N}000 à 400${N}000${N}FCFA)</option>
               </select>
               <p class="field__error" id="d-zone-err" hidden>Choisissez la zone du projet.</p></div>
             <div class="field"><label for="d-lieu">Commune ou ville</label>
@@ -698,6 +703,41 @@ page('visite-devis.html', {
           </div>
           <p class="form__status" role="status" id="d-status"></p>
         </form>
+      </div>
+    </div>
+  </section>
+  <section class="bande ground-inverse" id="grille" aria-labelledby="grille-h">
+    <div class="wrap">
+      <div class="tete tete--large">
+        <p class="eyebrow">Expertise · Architecture · Construction · Rénovation · Aménagement</p>
+        <h2 id="grille-h">Grille tarifaire des prestations</h2>
+      </div>
+      <div class="tarifs">
+        <article class="tarif">
+          <h3>1. Déplacement, expertise et visite de chantier</h3>
+          <ul class="rows"><li><span class="rows__name">Commune de Cocody</span><span class="rows__value">70${N}000${N}FCFA</span></li><li><span class="rows__name">Abidjan</span><span class="rows__value">100${N}000${N}FCFA</span></li><li><span class="rows__name">Grand Abidjan</span><span class="rows__value">150${N}000${N}FCFA</span></li><li><span class="rows__name">Intérieur du pays</span><span class="rows__value">200${N}000 à 400${N}000${N}FCFA</span></li></ul>
+          <p class="tarif__nb">Les frais de déplacement et de visite sont considérés comme une avance sur les travaux lorsque le chantier est attribué à l’Agence R-Emmanuel SARL. Si le chantier ne lui est pas attribué, ils restent acquis au titre des frais de déplacement et de transport. Pour les interventions à l’intérieur du pays, le logement est à la charge du client.</p>
+        </article>
+        <article class="tarif">
+          <h3>2. Prestations à la demande du client</h3>
+          <p>Conception de plans 2D et 3D${N}: plans d’aménagement 2D et 3D, images de présentation, devis estimatif ainsi que détails et cotations des dimensions des différents aménagements.</p>
+          <ul class="rows"><li><span class="rows__name">Plans 2D et 3D avec images, devis et détails des dimensions</span><span class="rows__value">300${N}000 à 500${N}000${N}FCFA</span></li><li><span class="rows__name">Vidéo de présentation du plan 3D</span><span class="rows__value">450${N}000${N}FCFA</span></li></ul>
+          <p class="tarif__nb">Les prestations de conception et la vidéo 3D sont facturées séparément. Elles ne sont pas incluses dans le coût total des travaux.</p>
+        </article>
+        <article class="tarif">
+          <h3>3. Expertise, conseils et rapport écrit</h3>
+          <p>Visite et inspection du bien, analyse de son état général, identification des anomalies et éventuelles malfaçons, conseils et recommandations techniques, et rapport écrit.</p>
+          <ul class="rows"><li><span class="rows__name">Villa basse</span><span class="rows__value">400${N}000${N}FCFA</span></li><li><span class="rows__name">Duplex</span><span class="rows__value">600${N}000${N}FCFA</span></li><li><span class="rows__name">Projet immobilier</span><span class="rows__value">2${N}000${N}000${N}FCFA</span></li></ul>
+        </article>
+        <article class="tarif tarif--conditions">
+          <h3>Conditions générales</h3>
+          <ul class="tarif__liste">
+            <li>Les tarifs sont établis selon la nature et l’importance des prestations.</li>
+            <li>Toute prestation supplémentaire fera l’objet d’une facturation distincte.</li>
+            <li>Les honoraires de conception et d’expertise sont indépendants du coût des travaux.</li>
+            <li>Un devis détaillé sera établi avant tout engagement contractuel.</li>
+          </ul>
+        </article>
       </div>
     </div>
   </section>
@@ -770,7 +810,7 @@ ${heroStatement({
           <p class="t-lead">«${N}Nous voyons votre projet comme le nôtre.${N}» C’est la phrase que l’agence écrit sur ses affiches, et la façon dont elle travaille.</p>
         </div>
         <ul class="rows span-6 start-7">
-          <li><span class="rows__name">Confiance</span><p>Les prix de visite sont publics et déduits du marché.</p></li>
+          <li><span class="rows__name">Confiance</span><p>Les prix de visite sont publics et comptent comme une avance sur les travaux.</p></li>
           <li><span class="rows__name">Proximité</span><p>Une agence à Cocody Angré, des équipes sur vos chantiers.</p></li>
           <li><span class="rows__name">Exigence du détail</span><p>Du gros œuvre à la dernière finition.</p></li>
           <li><span class="rows__name">Présence féminine sur les chantiers</span><p>Une directrice à la tête de l’agence et sur le terrain.</p></li>
@@ -868,7 +908,78 @@ ${CHANTIERS.map((c, n) => `
   </section>`).join('')}
 </main>
 ${visionneuse}
-`, { h2: 'Un projet similaire ?', line: `Décrivez-nous votre espace${N}: l’agence vient le voir et vous remet un devis, déduit du marché.` });
+`, { h2: 'Un projet similaire ?', line: `Décrivez-nous votre espace${N}: l’agence vient le voir et vous remet un devis détaillé avant tout engagement.` });
+
+
+/* ------------------------------------------------------------------ cuisines et dressings */
+const CUIS = [
+  ['v2', 'Villa', 'Dressing en bois sombre, portes vitrées éclairées'],
+  ['v6', 'Villa', 'Cuisine équipée aux façades claires'],
+  ['a6', 'Appartement meublé', 'Cuisine équipée, crédence en pierre'],
+  ['v3', 'Villa', 'Tête de lit capitonnée entre deux panneaux en lames de bois'],
+  ['v5', 'Villa', 'Meuble TV mural noir, niches éclairées et lames de bois'],
+  ['i3', 'Institut de beauté', 'Mur de niches en arches, sur mesure'],
+];
+page('cuisines-dressings.html', {
+  title: `Cuisines équipées et dressings sur mesure : ${NAME}, Abidjan`,
+  desc: `L’Agence R-Emmanuel conçoit et installe des cuisines équipées et fabrique des dressings et du mobilier sur mesure à Abidjan.`,
+}, 'cuisines', `
+<main id="top">
+${heroStatement({
+  h1: 'Cuisines équipées et dressings sur mesure', img: 'real/mos-dressing.jpg', alt: 'Dressing sur mesure en bois sombre, portes vitrées éclairées par LED', eyebrow: 'Aménagement et décoration',
+  lead: `L’agence dessine votre cuisine et votre dressing selon votre espace, les fabrique et les installe${N}: rangements, plans de travail, éclairage intégré et finitions.`,
+  btns: `<a class="btn btn--primary" href="visite-devis.html">${MAIN}${arrow}</a><a class="btn btn--secondary" href="${wa('Bonjour, je souhaite un devis pour une cuisine ou un dressing sur mesure.')}">Écrire sur WhatsApp</a>`,
+  facts: [['Cuisines', 'Conception et installation'], ['Dressings', 'Fabriqués sur mesure'], ['Mobilier', 'Fait pour votre espace']],
+})}
+  <section class="bande" id="realisations" aria-labelledby="cd-h">
+    <div class="wrap">
+      <div class="chantier__tete">
+        <div><p class="eyebrow">Sur nos chantiers</p><h2 id="cd-h">Nos cuisines, dressings et meubles sur mesure</h2></div>
+        <div class="stack-4"><p class="t-lead">Des photos prises chez nos clients${N}: une villa, un appartement meublé et un institut de beauté.</p><a class="btn btn--secondary" href="realisations.html">Voir toutes les réalisations${arrow}</a></div>
+      </div>
+      <ul class="galerie galerie--lien galerie--3">
+        ${CUIS.map(([f, ou, a]) => `<li><button class="galerie__item" type="button" data-src="assets/img/real/${f}.jpg" data-cap="${esc(ou + ' · ' + a)}"><img src="assets/img/real/${f}.jpg" alt="${esc(a)}" loading="lazy" width="900" height="1200"></button></li>`).join('\n        ')}
+      </ul>
+    </div>
+  </section>
+  <section class="bande ground-inverse" id="prestations" aria-labelledby="pr-h">
+    <div class="wrap">
+      <div class="grid grid--top">
+        <div class="span-5 stack-5"><h2 id="pr-h">Du dessin à la pose</h2><p class="t-lead">Chaque projet commence par une visite, comptée comme une avance sur les travaux si le chantier est confié à l’agence.</p></div>
+        <ul class="rows span-6 start-7">
+          <li><span class="rows__name">Conception et installation de cuisines</span><p>Votre cuisine dessinée selon la pièce, fabriquée puis posée.</p></li>
+          <li><span class="rows__name">Dressing et mobilier sur mesure</span><p>Dressings, lits, rangements et meubles faits pour votre espace.</p></li>
+          <li><span class="rows__name">Éclairage intégré</span><p>Niches et rangements éclairés, comme sur nos chantiers.</p></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+</main>
+${visionneuse}
+`, { h2: 'Un projet de cuisine ou de dressing ?', line: `Décrivez-nous votre espace${N}: l’agence vient le voir et vous remet un devis détaillé avant tout engagement.` });
+
+/* ------------------------------------------------------------------ chantiers en cours */
+page('chantiers-en-cours.html', {
+  title: `Nos chantiers en cours : ${NAME}, Abidjan`,
+  desc: `Les chantiers que l’Agence R-Emmanuel mène en ce moment, du gros œuvre à l’aménagement.`,
+}, 'chantiers', `
+<main id="top">
+${heroStatement({
+  h1: 'Nos chantiers en cours', img: 'terrain.jpg', alt: 'Une membre de l’équipe en casque et gilet de l’agence, sur un chantier', eyebrow: 'Sur le terrain',
+  lead: `Les chantiers que l’agence mène en ce moment, du gros œuvre à l’aménagement. L’équipe est présente sur chaque chantier, jusqu’à la remise des clés.`,
+  btns: `<a class="btn btn--primary" href="visite-devis.html">${MAIN}${arrow}</a><a class="btn btn--secondary" href="realisations.html">Voir nos réalisations</a>`,
+  facts: [['Suivi', 'Du gros œuvre à la finition'], ['Équipe', 'Présente sur le chantier'], ['Zone', 'Abidjan et intérieur du pays']],
+})}
+  <section class="bande" id="en-cours" aria-labelledby="ec-h">
+    <div class="wrap">
+      <div class="chantier__tete">
+        <div><p class="eyebrow">En ce moment</p><h2 id="ec-h">L’avancement de nos chantiers</h2></div>
+        <div class="stack-4"><p class="t-lead" data-assumed>Les photos des chantiers en cours seront publiées ici au fil de leur avancement.</p><a class="btn btn--secondary" href="${wa('Bonjour, je souhaite en savoir plus sur vos chantiers en cours.')}">Demander des nouvelles sur WhatsApp${arrow}</a></div>
+      </div>
+    </div>
+  </section>
+</main>
+`, { h2: 'Votre chantier pourrait être le prochain' });
 
 /* ------------------------------------------------------------------ contact */
 page('contact.html', {

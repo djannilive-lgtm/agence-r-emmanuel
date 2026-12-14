@@ -728,3 +728,62 @@ a.galerie__item { cursor: pointer; }
 /* 4 pôles + le bloc devis : le devis prend la place restante */
 @media (min-width: 640px) { .services > .service--devis:nth-child(5) { grid-column: span 2; } }
 #meubles-residences { padding-bottom: 24px !important; }
+/* menu à 7 rubriques : on passe au bouton Menu plus tôt */
+@media (max-width: 1365px) {
+  .nav .nav__links, .nav .nav__actions { display: none; }
+  .nav .nav__toggle { display: inline-grid; place-items: center; margin-left: auto; width: 44px; height: 44px; border-radius: var(--r-btn); border: 1px solid var(--line-strong); background: transparent; color: var(--ink); cursor: pointer; flex: none; }
+}
+@media (min-width: 1366px) { .nav .nav__links { gap: 2px; } .nav .nav__link { white-space: nowrap; } }
+
+/* grille tarifaire */
+.tarifs { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; }
+.tarif { background: #fffdf8; border: 1px solid color-mix(in srgb, var(--p-accent) 30%, transparent); border-radius: 16px; padding: 24px; display: grid; gap: 14px; align-content: start; box-shadow: var(--ombre); }
+.tarif h3 { margin: 0; font-size: 18px; color: var(--p-ink, #0a2046); }
+.tarif p { margin: 0; color: var(--muted); }
+.tarif .rows { margin: 0; }
+.tarif .rows__value { font-weight: 700; white-space: nowrap; }
+.tarif__nb { font-size: 14px; background: #f7ead2; border-radius: 10px; padding: 12px 14px; color: var(--p-ink, #0a2046) !important; }
+.tarif__liste { margin: 0; padding-left: 18px; display: grid; gap: 6px; }
+@media (max-width: 899px) { .tarifs { grid-template-columns: 1fr; } .tarif .rows__value { white-space: normal; text-align: right; } }
+.nav .nav__logo { flex: none; }
+.galerie--3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+@media (max-width: 899px) { .galerie--3 { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+.ph__img img[src$="terrain.jpg"], .ph img[src$="terrain.jpg"] { object-position: 50% 8%; }
+@media (min-width: 1024px) and (max-width: 1365px) { .nav--centre .nav__toggle { grid-column: 3; grid-row: 1; justify-self: end; } }
+
+/* menu en tiroir aussi entre 1024 et 1365 px (7 rubriques) */
+@media (min-width: 1024px) and (max-width: 1365px) {
+  .nav.is-open .nav__links {
+    display: flex; flex-direction: column; position: fixed; top: var(--nav); left: 0; right: 0; bottom: 0;
+    padding: var(--s-4) var(--gut) calc(var(--btn-h) * 2 + 56px); background: var(--bg); overflow-y: auto; gap: 0;
+  }
+  .nav.is-open .nav__item { display: grid; grid-template-columns: 1fr auto; height: auto; border-bottom: 1px solid var(--line); }
+  .nav.is-open .nav__link { height: 56px; padding: 0; font-size: 20px; background: none; }
+  .nav.is-open .nav__link[aria-current="page"]::after { left: 0; right: auto; width: 24px; bottom: 10px; }
+  .nav.is-open .nav__link::before { display: none; }
+  .nav.is-open .nav__link .chev { display: none; }
+  .nav.is-open .nav__expand {
+    display: inline-grid; place-items: center; width: 44px; height: 56px; border: 0; background: none; color: var(--ink); cursor: pointer;
+  }
+  .nav__expand svg { width: 16px; height: 16px; transition: transform var(--dur) var(--ease); }
+  .nav__item.is-expanded .nav__expand svg { transform: rotate(180deg); }
+  .nav.is-open .nav__menu {
+    position: static; grid-column: 1 / -1; display: none; opacity: 1; visibility: visible; transform: none;
+    box-shadow: none; border: 0; padding: 0 0 var(--s-4);
+  }
+  .nav.is-open .nav__item.is-expanded .nav__menu { display: block; }
+  .nav.is-open .nav__menu :is(.container, .wrap) { width: 100%; }
+  .nav.is-open .nav__menu .grid { row-gap: var(--s-4); }
+  /* menu cards become plain rows in the sheet (their title and line), the picture panel hidden */
+  .nav.is-open .menu-card { display: grid; gap: var(--s-1); padding: var(--s-2) 0; }
+  .nav.is-open .menu-card .panel { display: none; }
+  .nav.is-open .nav__actions {
+    display: grid; gap: var(--s-2); position: fixed; left: 0; right: 0; bottom: 0; z-index: 51;
+    padding: var(--s-4) var(--gut) calc(var(--s-4) + env(safe-area-inset-bottom)); background: var(--bg); border-top: 1px solid var(--line);
+  }
+  .nav.is-open .nav__actions .btn { width: 100%; height: 48px; font-size: var(--t-body); }
+  /* a text action (Sign in, a phone line) under the buttons, centred at their height */
+  .nav.is-open .nav__actions .nav__link { display: inline-flex; order: 2; justify-content: center; height: var(--btn-h); font-size: var(--t-body); }
+  body.nav-locked { overflow: hidden; }
+  .nav.is-open .nav__links { grid-column: auto; justify-content: flex-start; }
+}

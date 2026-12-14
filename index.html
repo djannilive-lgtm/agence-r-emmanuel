@@ -37,7 +37,7 @@
   --ly-scale: 1.12;
 }
 </style>
-<link rel="stylesheet" href="assets/site.css?v=de4bfd23">
+<link rel="stylesheet" href="assets/site.css?v=c8f9c77a">
 <script>try{if(sessionStorage.getItem('rem-ecran'))document.documentElement.classList.add('ecran-vu')}catch(e){}</script>
 <script>document.documentElement.classList.add('js-anim');setTimeout(()=>{if(!window.__anim)document.documentElement.classList.remove('js-anim')},2500)</script>
 </head>
@@ -48,6 +48,8 @@
     <a class="skip-link" href="#top">Aller au contenu</a>
     <a class="nav__logo" href="index.html"><img class="logo" src="assets/logo.png" width="888" height="361" alt="Agence R-Emmanuel SARL"></a>
     <nav class="nav__links" aria-label="Navigation principale">
+      <div class="nav__item"><a class="nav__link" href="index.html" aria-current="page">Accueil</a></div>
+      <div class="nav__item"><a class="nav__link" href="agence.html">À propos</a></div>
       <div class="nav__item">
         <a class="nav__link" href="index.html#services">Nos services <svg class="chev" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5l3 3 3-3" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
         <div class="nav__menu nav__menu--services">
@@ -68,8 +70,9 @@
           </div>
         </div>
       </div>
+      <div class="nav__item"><a class="nav__link" href="realisations.html">Réalisations</a></div>
       <div class="nav__item">
-        <a class="nav__link" href="biens.html">Nos biens <svg class="chev" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5l3 3 3-3" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        <a class="nav__link" href="biens.html">Biens immobiliers <svg class="chev" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5l3 3 3-3" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
         <div class="nav__menu nav__menu--biens">
           <div class="wrap mega mega--biens">
             <a class="mega__cat" href="biens.html#sejours"><img class="mega__vig" src="assets/img/real/cat-sejours.jpg" alt="" loading="lazy"><span><strong>Séjours courts</strong><small>Meublés à la nuit, façon Airbnb</small></span></a><a class="mega__cat" href="biens.html#meubles"><img class="mega__vig" src="assets/img/real/cat-meubles.jpg" alt="" loading="lazy"><span><strong>Appartements meublés</strong><small>Location au mois, prêts à vivre</small></span></a><a class="mega__cat" href="biens.html#appartements"><img class="mega__vig" src="assets/img/immeuble.jpg" alt="" loading="lazy"><span><strong>Appartements à louer</strong><small>Logements vides, du studio au 4 pièces</small></span></a><a class="mega__cat" href="biens.html#maisons-louer"><img class="mega__vig" src="assets/img/villa-blanche.jpg" alt="" loading="lazy"><span><strong>Maisons à louer</strong><small>Villas et duplex en location</small></span></a><a class="mega__cat" href="biens.html#maisons-vendre"><img class="mega__vig" src="assets/img/duplex-facade.jpg" alt="" loading="lazy"><span><strong>Maisons en vente</strong><small>Villas et duplex à acheter</small></span></a><a class="mega__cat" href="biens.html#terrains"><img class="mega__vig" src="assets/img/terrain-parcelles.jpg" alt="" loading="lazy"><span><strong>Terrains en vente</strong><small>Parcelles à Abidjan et à l’intérieur</small></span></a>
@@ -77,13 +80,11 @@
           </div>
         </div>
       </div>
-      <div class="nav__item"><a class="nav__link" href="realisations.html">Réalisations</a></div>
-      <div class="nav__item"><a class="nav__link" href="agence.html">Agence</a></div>
-      <div class="nav__item"><a class="nav__link" href="contact.html">Contact</a></div>
+      <div class="nav__item"><a class="nav__link" href="chantiers-en-cours.html">Chantiers en cours</a></div>
+      <div class="nav__item"><a class="nav__link" href="cuisines-dressings.html">Cuisines &amp; dressings</a></div>
     </nav>
     <div class="nav__actions">
-      <a class="nav__tel" href="tel:+2250151709325"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4h3l1.5 4-2 1.5a11 11 0 0 0 6 6l1.5-2 4 1.5v3a2 2 0 0 1-2 2A16 16 0 0 1 4 6a2 2 0 0 1 2-2z"/></svg>+225 01 51 70 93 25</a>
-      <a class="btn btn--primary" href="visite-devis.html">Demander un devis</a>
+      <a class="btn btn--primary" href="contact.html">Contact / Devis</a>
     </div>
     <button class="nav__toggle" type="button" aria-expanded="false" aria-label="Menu">
       <svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M2 5h14M2 13h14" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
@@ -220,12 +221,12 @@
       </div>
       <dl class="stats">
         <div><span class="sic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3.5 5 6v5.5c0 4 2.8 7.3 7 9 4.2-1.7 7-5 7-9V6z"/><path d="m9 12 2.2 2.2L15 10.4"/></svg></span><p class="stats__label">Services</p><dt>4 pôles</dt><dd>De la recherche foncière à la gestion du patrimoine</dd></div>
-        <div><span class="sic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 4.5h14v15H5z"/><path d="M8 9h8M8 12.5h8M8 16h4"/></svg></span><p class="stats__label">Visite et devis</p><dt>50 000 <small>FCFA</small></dt><dd>Dans le Grand Abidjan, déduits du marché</dd></div>
-        <div><span class="sic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 4v3"/><circle cx="12" cy="8.5" r="1.5"/><path d="M11 9.8 6 20M13 9.8 18 20"/><path d="M8 16.5c2.6 1.3 5.4 1.3 8 0"/></svg></span><p class="stats__label">Plans 2D et 3D</p><dt><small>dès</small> 200 000 <small>FCFA</small></dt><dd>Le tarif varie selon le projet</dd></div>
+        <div><span class="sic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 4.5h14v15H5z"/><path d="M8 9h8M8 12.5h8M8 16h4"/></svg></span><p class="stats__label">Visite et devis</p><dt><small>dès</small> 70 000 <small>FCFA</small></dt><dd>À Cocody, une avance sur les travaux</dd></div>
+        <div><span class="sic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 4v3"/><circle cx="12" cy="8.5" r="1.5"/><path d="M11 9.8 6 20M13 9.8 18 20"/><path d="M8 16.5c2.6 1.3 5.4 1.3 8 0"/></svg></span><p class="stats__label">Plans 2D et 3D</p><dt><small>dès</small> 300 000 <small>FCFA</small></dt><dd>Plans, images et devis estimatif</dd></div>
         <div><span class="sic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3.5 11.5 12 5l8.5 6.5"/><path d="M6 10v9h12v-9"/><path d="M10 19v-5h4v5"/></svg></span><p class="stats__label">Présence</p><dt>3 pays</dt><dd>Côte d’Ivoire, Sénégal, Cap-Vert</dd></div>
       </dl>
       <ul class="engagements">
-        <li><strong>Des prix annoncés avant la visite</strong><span>50 000 FCFA dans le Grand Abidjan, 100 000 FCFA ailleurs, déduits du coût global si vous confiez le marché.</span></li>
+        <li><strong>Des prix annoncés avant la visite</strong><span>De 70 000 FCFA à Cocody à 150 000 FCFA dans le Grand Abidjan, comptés comme une avance sur les travaux si vous confiez le chantier.</span></li>
         <li><strong>Un seul interlocuteur</strong><span>Foncier, plans, chantier, décoration, vente et gestion sont suivis par la même agence.</span></li>
         <li><strong>Des visites accompagnées</strong><span>Chaque bien se visite sur rendez-vous, avec un membre de l’agence.</span></li>
         <li><strong>Une équipe sur le terrain</strong><span>L’agence est présente sur ses chantiers, du gros œuvre à la finition.</span></li>
@@ -263,7 +264,8 @@
         </article>
         <article class="service service--devis">
           <header><span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 4.5h14v15H5z"/><path d="M8 9h8M8 12.5h8M8 16h4"/></svg></span><h3>Visite et devis</h3></header>
-          <ul><li>50 000 FCFA dans le Grand Abidjan</li><li>100 000 FCFA hors d’Abidjan</li><li>Déduits du coût global du marché</li></ul>
+          <ul><li>70 000 FCFA à Cocody, 100 000 FCFA à Abidjan</li><li>150 000 FCFA dans le Grand Abidjan</li><li>Une avance sur les travaux si le chantier est confié à l’agence</li></ul>
+          <a class="link" href="visite-devis.html#grille">Voir la grille tarifaire</a>
           <a class="btn btn--primary" href="visite-devis.html">Demander un devis<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a>
         </article>
       </div>
@@ -292,13 +294,13 @@
       <div class="tete">
         <p class="eyebrow">Visite et devis</p>
         <h2 id="tarifs-h">Du premier appel à la remise des clés</h2>
-        <p>La visite est déduite du coût global dès l’octroi du marché.</p>
+        <p>La visite est comptée comme une avance sur les travaux si le chantier est confié à l’agence.</p>
         <a class="btn btn--secondary" href="visite-devis.html">Demander un devis<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a>
       </div>
       <ol class="parcours">
         <li><span class="num">01</span><h3>Demande</h3><p>Vous décrivez le besoin, le lieu, le budget et la date souhaitée.</p></li>
-        <li><span class="num">02</span><h3>Visite</h3><p>50 000 FCFA dans le Grand Abidjan, 100 000 FCFA hors d’Abidjan.</p></li>
-        <li><span class="num">03</span><h3>Devis</h3><p>Un devis chiffré. Les plans 2D et 3D démarrent à 200 000 FCFA.</p></li>
+        <li><span class="num">02</span><h3>Visite</h3><p>De 70 000 FCFA à Cocody à 150 000 FCFA dans le Grand Abidjan.</p></li>
+        <li><span class="num">03</span><h3>Devis</h3><p>Un devis détaillé avant tout engagement. Plans 2D et 3D : 300 000 à 500 000 FCFA.</p></li>
         <li><span class="num">04</span><h3>Chantier</h3><p>Le suivi va du gros œuvre à la finition.</p></li>
       </ol>
     </div>
@@ -327,12 +329,12 @@
   <div class="wrap pied__grid">
     <div class="pied__cta">
       <h2 id="close-h">Parlons de votre projet</h2>
-      <p>La visite coûte 50 000 FCFA dans le Grand Abidjan. Elle est déduite du coût global dès l’octroi du marché.</p>
+      <p>La visite coûte 70 000 FCFA à Cocody et 100 000 FCFA à Abidjan. Elle est comptée comme une avance sur les travaux si le chantier est confié à l’agence.</p>
       <a class="btn btn--primary" href="visite-devis.html">Demander un devis<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a>
     </div>
     <ul class="pied__contact">
       <li><span class="pic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 6.5h16v11H4z"/><path d="m4 7 8 6 8-6"/></svg></span><a href="mailto:remmanuelagence@gmail.com">remmanuelagence@gmail.com</a></li>
-      <li><span class="pic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M6 4h3l1.5 4-2 1.5a11 11 0 0 0 6 6l1.500-2 4 1.500v3a2 2 0 0 1-2 2A16 16 0 0 1 4 6a2 2 0 0 1 2-2z"/></svg></span><span><a href="tel:+2250151709325">+225 01 51 70 93 25</a><br><a href="tel:+2250170894525">+225 01 70 89 45 25</a><br><a href="tel:+2250152569057">+225 01 52 56 90 57</a></span></li>
+      <li><span class="pic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M6 4h3l1.5 4-2 1.5a11 11 0 0 0 6 6l1.500-2 4 1.500v3a2 2 0 0 1-2 2A16 16 0 0 1 4 6a2 2 0 0 1 2-2z"/></svg></span><span><a href="tel:+2250151709325">+225 01 51 70 93 25</a><br><a href="tel:+2250712584204">+225 07 12 58 42 04</a><br><a href="tel:+2250170894525">+225 01 70 89 45 25</a><br><a href="tel:+2250152569057">+225 01 52 56 90 57</a></span></li>
       <li><span class="pic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 21s7-6.200 7-11.500a7 7 0 0 0-14 0C5 14.800 12 21 12 21z"/><circle cx="12" cy="9.500" r="2.500"/></svg></span><span>Cocody Angré, Abidjan<br>Côte d’Ivoire</span></li>
       <li><span class="pic" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.500"/><path d="M13 20.500v-7h2.500l.5-3H13V9c0-1 .500-1.500 1.500-1.500H16V5h-2.200C11.800 5 10.500 6.300 10.500 8.500v2H8.500v3h2v7"/></svg></span><span>Facebook : Agence R-Emmanuel Immobilier</span></li>
     </ul>

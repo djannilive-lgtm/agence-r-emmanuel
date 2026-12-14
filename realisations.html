@@ -37,7 +37,7 @@
   --ly-scale: 1.12;
 }
 </style>
-<link rel="stylesheet" href="assets/site.css?v=de4bfd23">
+<link rel="stylesheet" href="assets/site.css?v=c8f9c77a">
 <script>try{if(sessionStorage.getItem('rem-ecran'))document.documentElement.classList.add('ecran-vu')}catch(e){}</script>
 <script>document.documentElement.classList.add('js-anim');setTimeout(()=>{if(!window.__anim)document.documentElement.classList.remove('js-anim')},2500)</script>
 </head>
@@ -48,6 +48,8 @@
     <a class="skip-link" href="#top">Aller au contenu</a>
     <a class="nav__logo" href="index.html"><img class="logo" src="assets/logo.png" width="888" height="361" alt="Agence R-Emmanuel SARL"></a>
     <nav class="nav__links" aria-label="Navigation principale">
+      <div class="nav__item"><a class="nav__link" href="index.html">Accueil</a></div>
+      <div class="nav__item"><a class="nav__link" href="agence.html">À propos</a></div>
       <div class="nav__item">
         <a class="nav__link" href="index.html#services">Nos services <svg class="chev" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5l3 3 3-3" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
         <div class="nav__menu nav__menu--services">
@@ -68,8 +70,9 @@
           </div>
         </div>
       </div>
+      <div class="nav__item"><a class="nav__link" href="realisations.html" aria-current="page">Réalisations</a></div>
       <div class="nav__item">
-        <a class="nav__link" href="biens.html">Nos biens <svg class="chev" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5l3 3 3-3" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        <a class="nav__link" href="biens.html">Biens immobiliers <svg class="chev" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5l3 3 3-3" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
         <div class="nav__menu nav__menu--biens">
           <div class="wrap mega mega--biens">
             <a class="mega__cat" href="biens.html#sejours"><img class="mega__vig" src="assets/img/real/cat-sejours.jpg" alt="" loading="lazy"><span><strong>Séjours courts</strong><small>Meublés à la nuit, façon Airbnb</small></span></a><a class="mega__cat" href="biens.html#meubles"><img class="mega__vig" src="assets/img/real/cat-meubles.jpg" alt="" loading="lazy"><span><strong>Appartements meublés</strong><small>Location au mois, prêts à vivre</small></span></a><a class="mega__cat" href="biens.html#appartements"><img class="mega__vig" src="assets/img/immeuble.jpg" alt="" loading="lazy"><span><strong>Appartements à louer</strong><small>Logements vides, du studio au 4 pièces</small></span></a><a class="mega__cat" href="biens.html#maisons-louer"><img class="mega__vig" src="assets/img/villa-blanche.jpg" alt="" loading="lazy"><span><strong>Maisons à louer</strong><small>Villas et duplex en location</small></span></a><a class="mega__cat" href="biens.html#maisons-vendre"><img class="mega__vig" src="assets/img/duplex-facade.jpg" alt="" loading="lazy"><span><strong>Maisons en vente</strong><small>Villas et duplex à acheter</small></span></a><a class="mega__cat" href="biens.html#terrains"><img class="mega__vig" src="assets/img/terrain-parcelles.jpg" alt="" loading="lazy"><span><strong>Terrains en vente</strong><small>Parcelles à Abidjan et à l’intérieur</small></span></a>
@@ -77,13 +80,11 @@
           </div>
         </div>
       </div>
-      <div class="nav__item"><a class="nav__link" href="realisations.html" aria-current="page">Réalisations</a></div>
-      <div class="nav__item"><a class="nav__link" href="agence.html">Agence</a></div>
-      <div class="nav__item"><a class="nav__link" href="contact.html">Contact</a></div>
+      <div class="nav__item"><a class="nav__link" href="chantiers-en-cours.html">Chantiers en cours</a></div>
+      <div class="nav__item"><a class="nav__link" href="cuisines-dressings.html">Cuisines &amp; dressings</a></div>
     </nav>
     <div class="nav__actions">
-      <a class="nav__tel" href="tel:+2250151709325"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4h3l1.5 4-2 1.5a11 11 0 0 0 6 6l1.5-2 4 1.5v3a2 2 0 0 1-2 2A16 16 0 0 1 4 6a2 2 0 0 1 2-2z"/></svg>+225 01 51 70 93 25</a>
-      <a class="btn btn--primary" href="visite-devis.html">Demander un devis</a>
+      <a class="btn btn--primary" href="contact.html">Contact / Devis</a>
     </div>
     <button class="nav__toggle" type="button" aria-expanded="false" aria-label="Menu">
       <svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M2 5h14M2 13h14" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
@@ -208,12 +209,12 @@ const d = document.querySelector('.visionneuse'); if (d) {
   <div class="wrap pied__grid">
     <div class="pied__cta">
       <h2 id="close-h">Un projet similaire ?</h2>
-      <p>Décrivez-nous votre espace : l’agence vient le voir et vous remet un devis, déduit du marché.</p>
+      <p>Décrivez-nous votre espace : l’agence vient le voir et vous remet un devis détaillé avant tout engagement.</p>
       <a class="btn btn--primary" href="visite-devis.html">Demander un devis<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a>
     </div>
     <ul class="pied__contact">
       <li><span class="pic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 6.5h16v11H4z"/><path d="m4 7 8 6 8-6"/></svg></span><a href="mailto:remmanuelagence@gmail.com">remmanuelagence@gmail.com</a></li>
-      <li><span class="pic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M6 4h3l1.5 4-2 1.5a11 11 0 0 0 6 6l1.500-2 4 1.500v3a2 2 0 0 1-2 2A16 16 0 0 1 4 6a2 2 0 0 1 2-2z"/></svg></span><span><a href="tel:+2250151709325">+225 01 51 70 93 25</a><br><a href="tel:+2250170894525">+225 01 70 89 45 25</a><br><a href="tel:+2250152569057">+225 01 52 56 90 57</a></span></li>
+      <li><span class="pic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M6 4h3l1.5 4-2 1.5a11 11 0 0 0 6 6l1.500-2 4 1.500v3a2 2 0 0 1-2 2A16 16 0 0 1 4 6a2 2 0 0 1 2-2z"/></svg></span><span><a href="tel:+2250151709325">+225 01 51 70 93 25</a><br><a href="tel:+2250712584204">+225 07 12 58 42 04</a><br><a href="tel:+2250170894525">+225 01 70 89 45 25</a><br><a href="tel:+2250152569057">+225 01 52 56 90 57</a></span></li>
       <li><span class="pic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 21s7-6.200 7-11.500a7 7 0 0 0-14 0C5 14.800 12 21 12 21z"/><circle cx="12" cy="9.500" r="2.500"/></svg></span><span>Cocody Angré, Abidjan<br>Côte d’Ivoire</span></li>
       <li><span class="pic" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.500"/><path d="M13 20.500v-7h2.500l.5-3H13V9c0-1 .500-1.500 1.500-1.500H16V5h-2.200C11.800 5 10.500 6.300 10.500 8.500v2H8.500v3h2v7"/></svg></span><span>Facebook : Agence R-Emmanuel Immobilier</span></li>
     </ul>
