@@ -813,4 +813,4 @@ a.galerie__item { cursor: pointer; }
   .tabbar__item:active .tabbar__ic { transform: scale(.94); }
   body.nav-locked .tabbar { display: none; }
 }
-@media (max-width: 767px) { .nav:not(.is-open) .nav__actions { display: none !important; } .nav:not(.is-open) .nav__toggle { margin-left: auto; } }
+@media (max-width: 767px) { .nav:not(.is-open) .nav__actions { display: none !important; } .nav:not(.is-open) .nav__toggle { margin-left: auto !important; } }
