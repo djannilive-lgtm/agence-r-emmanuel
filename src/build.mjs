@@ -59,7 +59,7 @@ const POLES = [
     facts: [['Intérieur', 'Architecture et décoration'], ['Cuisines', 'Conception et installation'], ['Sur mesure', 'Dressings et mobilier']],
     h2: 'L’excellence dans chaque détail', sub: 'Chaque aménagement est chiffré sur devis, après une visite des lieux.',
     rows: [['Architecture d’intérieur', 'Distribution et conception de vos espaces intérieurs.'], ['Aménagement d’espaces', 'Agencement des pièces, des bureaux et des commerces.'], ['Décoration intérieure', 'Choix des matières, des couleurs, de la lumière et du mobilier.'], ['Conception et installation de cuisines', 'Votre cuisine dessinée, fabriquée et posée.'], ['Dressing et mobilier sur mesure', 'Dressings, lits, rangements et meubles faits pour votre espace.']] },
-  { slug: 'procedures-foncieres', nav: 'Procédures', title: 'Procédures administratives et foncières', img: '', alt: '', ic: 'devis',
+  { slug: 'procedures-foncieres', nav: 'Procédures', title: 'Procédures administratives et foncières', img: 'real/z002.jpg', alt: 'Rendu 3D d’une villa de plain-pied, plan conçu par l’agence', ic: 'devis',
     h1: 'Permis de construire, ACD et sécurisation foncière',
     lead: `L’agence suit vos démarches administratives et foncières${N}: obtention du permis de construire, Arrêté de Concession Définitive (ACD), régularisation et sécurisation de vos biens.`,
     cta: ['Écrire sur WhatsApp', wa('Bonjour, je souhaite être accompagné pour une procédure foncière.')],
@@ -73,9 +73,9 @@ const SERVICES = POLES.map(p => ({ titre: p.title, ic: p.ic, lien: `${p.slug}.ht
 const CATS = [
   { id: 'sejours', img: 'real/cat-sejours.jpg', alt: 'Salon d’un appartement meublé : canapés orange, tables basses rondes et tapis', nom: 'Séjours courts', sous: 'Meublés à la nuit, façon Airbnb', ic: 'appartement' },
   { id: 'meubles', img: 'real/cat-meubles.jpg', alt: 'Table à manger dressée pour six dans un appartement meublé', nom: 'Appartements meublés', sous: 'Location au mois, prêts à vivre', ic: 'appartement' },
-  { id: 'appartements', nom: 'Appartements à louer', sous: 'Logements vides, du studio au 4 pièces', ic: 'appartement' },
-  { id: 'maisons-louer', nom: 'Maisons à louer', sous: 'Villas et duplex en location', ic: 'villa' },
-  { id: 'maisons-vendre', nom: 'Maisons en vente', sous: 'Villas et duplex à acheter', ic: 'duplex' },
+  { id: 'appartements', img: 'real/z051.jpg', alt: 'Salon d’appartement : canapé d’angle beige face à une grande baie vitrée', nom: 'Appartements à louer', sous: 'Logements vides, du studio au 4 pièces', ic: 'appartement' },
+  { id: 'maisons-louer', img: 'real/z060.jpg', alt: 'Duplex : salon, escalier en verre et mezzanine', nom: 'Maisons à louer', sous: 'Villas et duplex en location', ic: 'villa' },
+  { id: 'maisons-vendre', img: 'real/z054.jpg', alt: 'Maison avec piscine, murs orange et pergola', nom: 'Maisons en vente', sous: 'Villas et duplex à acheter', ic: 'duplex' },
   { id: 'terrains', nom: 'Terrains en vente', sous: 'Parcelles à Abidjan et à l’intérieur', ic: 'terrain' },
 ];
 
@@ -939,11 +939,15 @@ ${heroStatement({
     <div class="wrap">
       <div class="chantier__tete">
         <div><p class="eyebrow">En ce moment</p><h2 id="ec-h">L’avancement de nos chantiers</h2></div>
-        <div class="stack-4"><p class="t-lead" data-assumed>Les photos des chantiers en cours seront publiées ici au fil de leur avancement.</p><a class="btn btn--secondary" href="${wa('Bonjour, je souhaite en savoir plus sur vos chantiers en cours.')}">Demander des nouvelles sur WhatsApp${arrow}</a></div>
+        <div class="stack-4"><p class="t-lead">Cuisines, dressings et meubles en cours de fabrication et de pose chez nos clients.</p><a class="btn btn--secondary" href="${wa('Bonjour, je souhaite en savoir plus sur vos chantiers en cours.')}">Demander des nouvelles sur WhatsApp${arrow}</a></div>
       </div>
+      <ul class="galerie">
+        ${[['z102', 'Cuisine avec îlot pendant la pose, films de protection'], ['z112', 'Cuisine en bois clair et blanc en cours de pose'], ['z096', 'Cuisine en bois clair en cours de pose'], ['z098', 'La même cuisine, autre angle'], ['z086', 'Dressing aux portes vitrées cadre noir, en cours d’installation'], ['z090', 'Meuble TV mural blanc et noyer, avant finitions'], ['z066', 'Meuble TV en tasseaux et panneau effet marbre, avant la pose de la télévision'], ['z097', 'Placard quatre portes en bois, mur encore brut']].map(([f, a]) => `<li><button class="galerie__item" type="button" data-src="assets/img/real/${f}.jpg" data-cap="${esc('Chantier en cours · ' + a)}"><img src="assets/img/real/${f}.jpg" alt="${esc(a)}" loading="lazy"></button></li>`).join('\n        ')}
+      </ul>
     </div>
   </section>
 </main>
+${visionneuse}
 `, { h2: 'Votre chantier pourrait être le prochain' });
 
 /* ------------------------------------------------------------------ contact */
