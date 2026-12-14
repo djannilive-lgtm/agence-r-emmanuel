@@ -6,8 +6,9 @@ Fiche établie le 4 décembre 2026. Aucun mot de passe n'est noté ici : garde-l
 
 | Quoi | Où | Remarque |
 |---|---|---|
+| Site en ligne (GitHub Pages) | https://djannilive-lgtm.github.io/agence-r-emmanuel/ | Public, mis à jour à chaque modification du dépôt |
 | Lien de présentation (Claude) | https://claude.ai/artifact/EjTb3qUSxQbyG84qxRUGm5 | Privé : à partager avec le bouton « Partager » de la page |
-| Dépôt GitHub (code + site) | https://github.com/djannilive-lgtm/agence-r-emmanuel | Privé, branche `main` |
+| Dépôt GitHub (code + site) | https://github.com/djannilive-lgtm/agence-r-emmanuel | Public, branche `main` |
 | Compte GitHub propriétaire | `djannilive-lgtm` | L'appli « Claude » y est installée (accès : tous les dépôts) |
 | Hébergement Vercel | pas encore en ligne | Compte Vercel relié à Claude : `anonymus8167-6547` (à confirmer) |
 
@@ -60,9 +61,10 @@ Sur vercel.com : « Add New… → Project », importer le dépôt GitHub. Aucun
 
 - Agence R-Emmanuel SARL, Cocody Angré, Abidjan
 - Téléphone / WhatsApp principal : +225 01 51 70 93 25
-- Autres numéros : +225 01 70 89 45 25, +225 01 52 56 90 57
+- Autres numéros : +225 07 12 58 42 04, +225 01 70 89 45 25, +225 01 52 56 90 57
 - E-mail : remmanuelagence@gmail.com
-- Visite : 50 000 FCFA dans le Grand Abidjan, 100 000 FCFA hors d'Abidjan, déduite du coût global
+- Visite : 70 000 FCFA (Cocody), 100 000 FCFA (Abidjan), 150 000 FCFA (Grand Abidjan), 200 000 à 400 000 FCFA (intérieur du pays) ; avance sur les travaux si le chantier est attribué
+- Plans 2D et 3D : 300 000 à 500 000 FCFA ; vidéo 3D : 450 000 FCFA ; expertise : 400 000 à 2 000 000 FCFA (grille complète sur la page Visite et devis)
 
 ## 8. À valider avec le client avant la mise en ligne définitive
 
