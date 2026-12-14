@@ -38,10 +38,10 @@ const IC = {
 const icon = (k, cls = 'ic') => `<span class="${cls}" aria-hidden="true"><svg viewBox="0 0 24 24">${IC[k]}</svg></span>`;
 
 const POLES = [
-  { slug: 'architecture', nav: 'Architecture', title: 'Architecture et construction', img: 'grue.jpg', alt: 'Grue de chantier au-dessus d’un immeuble en béton en construction', ic: 'architecture',
+  { slug: 'architecture', nav: 'Architecture', title: 'Architecture et construction', img: 'real/z002.jpg', alt: 'Rendu 3D d’une villa de plain-pied conçue par l’agence : toitures vertes, garage et jardin', ic: 'architecture',
     h1: 'Plans, construction et suivi de chantier',
     lead: `L’agence conçoit vos plans en 2D et en 3D de 300${N}000 à 500${N}000${N}FCFA, construit villas et bâtiments, coordonne le chantier et réhabilite les constructions existantes.`,
-    cta: ['Demander un devis', 'visite-devis.html'],
+    cta: ['Écrire sur WhatsApp', wa('Bonjour, je souhaite un devis pour des plans ou une construction.')],
     facts: [['Plans 2D et 3D', `De 300${N}000 à 500${N}000${N}FCFA`], ['Construction', 'Villas et bâtiments'], ['Chantier', 'Suivi et coordination']],
     h2: 'De la première esquisse à la remise des clés', sub: 'Le prix des plans et des travaux varie selon le projet. Il est fixé après la visite.',
     rows: [['Conception de plans 2D et 3D', 'Plans, images de présentation, devis estimatif et cotes des aménagements.', `300${N}000 à 500${N}000${N}FCFA`], ['Construction de villas et bâtiments', 'Du gros œuvre à la finition.'], ['Suivi et coordination de chantiers', 'Un suivi des travaux et des corps de métier jusqu’à la livraison.'], ['Réhabilitation et rénovation', 'Remise en état et modernisation de constructions existantes.']] },
@@ -839,6 +839,12 @@ ${heroStatement({
 
 /* ------------------------------------------------------------------ réalisations */
 const CHANTIERS = [
+  { id: 'appartements-decores', k: 'z', nom: 'Appartements aménagés et décorés', an: '', couv: 'z001.jpg',
+    files: ['z001.jpg', 'z004.jpg', 'z003.jpg', 'z006.jpg', 'z005.jpg', 'z007.jpg', 'z008.jpg', 'z009.jpg', 'z010.jpg', 'z011.jpg', 'z012.jpg', 'z013.jpg'],
+    quoi: 'Aménagement, mobilier et décoration',
+    txt: `Salons, chambres et coins repas${N}: mobilier, éclairage LED intégré, tasseaux muraux, miroirs et décoration, jusqu’aux derniers détails.`,
+    tags: ['Décoration', 'Mobilier', 'Éclairage LED', 'Tasseaux muraux'],
+    ph: ['Grand salon blanc, poufs galets et mur TV', 'Salon au canapé orange, plafond lumineux et claustra en bois', 'Chambre au lit éclairé par en dessous, tableau abstrait', 'La même chambre, vue de face', 'Console en bois, lampe trépied et tableau abstrait', 'Salon : tasseaux noirs, meuble TV éclairé, table basse ronde', 'Miroirs ovales, buffet noir et bois, coin bar', 'Fauteuil bleu canard et meuble TV suspendu', 'Tasseaux muraux et branche décorative', 'Salon et coin repas : canapés gris et miroirs ovales', 'Salon lumineux, coussins verts et grande baie', 'Table basse noire et décoration'] },
   { id: 'institut', k: 'i', nom: 'Institut de beauté', an: '2026', couv: 'proj-institut.jpg',
     quoi: 'Décoration, faux plafonds et éclairage',
     txt: `Murs sculptés en vagues, arches et faux plafonds aux formes courbes, éclairage LED intégré, niches de présentation, cabines de soin et espace pédicure.`,
@@ -855,7 +861,8 @@ const CHANTIERS = [
     tags: ['Ameublement', 'Décoration', 'Location meublée'],
     ph: ['Salon et salle à manger ouverts', 'Table dressée pour six', 'Coin salon : canapés orange et tables basses rondes', 'Chambre : lit double, TV murale et rideaux bleus', 'Chambre : armoire en bois et TV murale', 'Cuisine équipée, crédence en pierre', 'Salle d’eau avec douche à l’italienne', 'Fauteuil arrondi en velours orange'] },
 ];
-const vignettePh = (c, i, n = c.ph[i]) => `<li><button class="galerie__item" type="button" data-src="assets/img/real/${c.k}${i + 1}.jpg" data-cap="${esc(c.nom + ' · ' + n)}"><img src="assets/img/real/${c.k}${i + 1}.jpg" alt="${esc(n)}" loading="lazy" width="900" height="1200"></button></li>`;
+const phFile = (c, i) => c.files ? c.files[i] : `${c.k}${i + 1}.jpg`;
+const vignettePh = (c, i, n = c.ph[i]) => `<li><button class="galerie__item" type="button" data-src="assets/img/real/${phFile(c, i)}" data-cap="${esc(c.nom + ' · ' + n)}"><img src="assets/img/real/${phFile(c, i)}" alt="${esc(n)}" loading="lazy" width="900" height="1200"></button></li>`;
 const visionneuse = `
 <dialog class="visionneuse" aria-label="Photo agrandie">
   <figure><img alt=""><figcaption></figcaption></figure>
@@ -884,7 +891,7 @@ page('realisations.html', {
 <main id="top">
 ${heroStatement({
   h1: 'Nos chantiers, du gros œuvre à l’aménagement', img: 'real/proj-villa.jpg', alt: 'Salon d’une villa aménagée par l’agence : fauteuil, canapé d’angle et meuble TV éclairé', eyebrow: 'Réalisations',
-  lead: `Trois chantiers récents de l’agence${N}: un institut de beauté, une villa et un appartement meublé. Toutes les photos ont été prises chez nos clients.`,
+  lead: `Des chantiers récents de l’agence${N}: des appartements aménagés et décorés, un institut de beauté, une villa et un appartement meublé. Toutes les photos ont été prises chez nos clients.`,
   btns: `<a class="btn btn--primary" href="visite-devis.html">${MAIN}${arrow}</a><a class="btn btn--secondary" href="${wa('Bonjour, j’ai vu vos réalisations et je souhaite un devis.')}">Écrire sur WhatsApp</a>`,
   facts: CHANTIERS.map(c => [c.nom, c.quoi]),
 })}
@@ -893,7 +900,7 @@ ${CHANTIERS.map((c, n) => `
     <div class="wrap">
       <div class="chantier__tete">
         <div>
-          <p class="eyebrow">Chantier ${n + 1} · ${c.an}</p>
+          <p class="eyebrow">Chantier ${n + 1}${c.an ? ` · ${c.an}` : ''}</p>
           <h2 id="${c.id}-h">${c.nom}</h2>
         </div>
         <div class="stack-4">
@@ -913,12 +920,18 @@ ${visionneuse}
 
 /* ------------------------------------------------------------------ cuisines et dressings */
 const CUIS = [
+  ['z078', 'Cuisine', 'Cuisine anthracite, plan de travail blanc et vitrines éclairées'],
+  ['z103', 'Cuisine', 'Cuisine avec îlot, façades bois et beige, terminée'],
+  ['z102', 'Chantier', 'La même cuisine avec îlot, pendant la pose'],
   ['v2', 'Villa', 'Dressing en bois sombre, portes vitrées éclairées'],
+  ['z104', 'Cuisine', 'Cuisine bois et noir mat, plan de travail noir'],
   ['v6', 'Villa', 'Cuisine équipée aux façades claires'],
+  ['z079', 'Cuisine', 'Plaque de cuisson et four encastré, cuisine anthracite'],
   ['a6', 'Appartement meublé', 'Cuisine équipée, crédence en pierre'],
+  ['z105', 'Cuisine', 'Cuisine bois et noir mat, linéaire d’évier'],
   ['v3', 'Villa', 'Tête de lit capitonnée entre deux panneaux en lames de bois'],
+  ['z080', 'Cuisine', 'Hotte et crédence, cuisine anthracite'],
   ['v5', 'Villa', 'Meuble TV mural noir, niches éclairées et lames de bois'],
-  ['i3', 'Institut de beauté', 'Mur de niches en arches, sur mesure'],
 ];
 page('cuisines-dressings.html', {
   title: `Cuisines équipées et dressings sur mesure : ${NAME}, Abidjan`,
@@ -935,7 +948,7 @@ ${heroStatement({
     <div class="wrap">
       <div class="chantier__tete">
         <div><p class="eyebrow">Sur nos chantiers</p><h2 id="cd-h">Nos cuisines, dressings et meubles sur mesure</h2></div>
-        <div class="stack-4"><p class="t-lead">Des photos prises chez nos clients${N}: une villa, un appartement meublé et un institut de beauté.</p><a class="btn btn--secondary" href="realisations.html">Voir toutes les réalisations${arrow}</a></div>
+        <div class="stack-4"><p class="t-lead">Des cuisines, dressings et meubles réalisés par l’agence chez ses clients.</p><a class="btn btn--secondary" href="realisations.html">Voir toutes les réalisations${arrow}</a></div>
       </div>
       <ul class="galerie galerie--lien galerie--3">
         ${CUIS.map(([f, ou, a]) => `<li><button class="galerie__item" type="button" data-src="assets/img/real/${f}.jpg" data-cap="${esc(ou + ' · ' + a)}"><img src="assets/img/real/${f}.jpg" alt="${esc(a)}" loading="lazy" width="900" height="1200"></button></li>`).join('\n        ')}
